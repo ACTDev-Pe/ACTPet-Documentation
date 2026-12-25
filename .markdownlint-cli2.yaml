@@ -1,0 +1,14 @@
+config:
+  # Los párrafos y las tablas pueden tener líneas largas
+  MD013: false
+  # Permite repetir un título en secciones distintas
+  MD024:
+    siblings_only: true
+  # Permite HTML, por ejemplo para ajustar el tamaño de una imagen
+  MD033: false
+  # Permite tablas sin alinear las columnas
+  MD060: false
+  # Permite usar negrita como subtítulo corto
+  MD036: false
+  # Permite que una lista numerada continúe después de un subtítulo
+  MD029: false

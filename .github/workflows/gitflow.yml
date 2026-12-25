@@ -1,0 +1,31 @@
+name: GitFlow
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  source-branch:
+    name: Rama de origen
+    runs-on: ubuntu-latest
+    steps:
+      - name: Revisar qué ramas entran a main
+        env:
+          BASE: ${{ github.base_ref }}
+          HEAD: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          if [[ "$BASE" != "main" ]]; then
+            echo "El pull request no apunta a main. No hay nada que revisar."
+            exit 0
+          fi
+
+          if [[ "$HEAD_REPO" == "$GITHUB_REPOSITORY" && "$HEAD" =~ ^(release|hotfix)/.+ ]]; then
+            echo "Rama de origen correcta."
+            exit 0
+          fi
+
+          echo "::error::A main solo entran ramas release/* y hotfix/* de este repositorio. Cambia el destino del pull request a develop."
+          exit 1

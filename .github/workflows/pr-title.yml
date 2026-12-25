@@ -1,0 +1,30 @@
+name: Título del pull request
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  conventional-commits:
+    name: Conventional Commits
+    runs-on: ubuntu-latest
+    steps:
+      - name: Revisar el título
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(feat|fix|docs|test|refactor|style|build|ci|chore)(\([a-z0-9-]+\))?!?: [^A-Z ].*[^. ]$'
+
+          if [[ ! "$TITLE" =~ $pattern ]]; then
+            echo "::error::El título no sigue Conventional Commits. Formato: tipo(módulo): descripción, con minúscula inicial y sin punto final. Ejemplo: docs(chapter-2): add bounded context canvases"
+            exit 1
+          fi
+
+          if (( ${#TITLE} > 72 )); then
+            echo "::error::El título tiene ${#TITLE} caracteres. El máximo es 72."
+            exit 1
+          fi
+
+          echo "Título correcto."

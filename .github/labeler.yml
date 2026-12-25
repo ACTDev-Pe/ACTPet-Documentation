@@ -1,0 +1,23 @@
+chapter-1:
+  - changed-files:
+      - any-glob-to-any-file:
+          - docs/chapter-1.md
+          - assets/chapter-1/**
+
+chapter-2:
+  - changed-files:
+      - any-glob-to-any-file:
+          - docs/chapter-2.md
+          - assets/chapter-2/**
+
+chapter-3:
+  - changed-files:
+      - any-glob-to-any-file:
+          - docs/chapter-3.md
+          - assets/chapter-3/**
+
+chapter-4:
+  - changed-files:
+      - any-glob-to-any-file:
+          - docs/chapter-4.md
+          - assets/chapter-4/**
