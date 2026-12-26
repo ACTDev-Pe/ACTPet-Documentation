@@ -5,7 +5,88 @@
 ### 3.1.1. Style Guidelines
 
 #### 3.1.1.1. General Style Guidelines
+La [Figura 3.1](#figura-3-1) identifica el isotipo y logotipo corporativo de ACTPet. La [Figura 3.2](#figura-3-2) identifica las dimensiones del tono de comunicación y lenguaje aplicado en las plataformas. ACTPet es un proyecto de código abierto, gratuito y de libre uso.
 
+<a id="figura-3-1"></a>
+
+**Figura 3.1**
+
+*Branding oficial de ACTPet*
+
+<img src="../assets/chapter-3/branding.png" alt="Branding de ACTPet" width="200">
+
+* **Branding:** La identidad visual combina una huella de mascota con el nombre ACTPet. Los colores del logotipo corresponden a la paleta corporativa.
+
+<a id="figura-3-2"></a>
+
+**Figura 3.2**
+
+*Tono de comunicación y lenguaje aplicado*
+
+<img src="../assets/chapter-3/language-type.png" alt="Tono de Lenguaje" width="300">
+
+* **Language (Serio, Formal, Respetuoso y Directo):** El lenguaje es serio y formal, trata al usuario con respeto y comunica la información de forma directa, sin ambigüedades ni modismos.
+
+##### Paleta de Colores (Colors)
+La [Figura 3.3](#figura-3-3) identifica la paleta de colores corporativa. La [Tabla 3.1](#tabla-3-1) permite comparar los códigos hexadecimales, roles y la justificación de uso en la interfaz.
+
+<a id="figura-3-3"></a>
+
+**Figura 3.3**
+
+*Paleta de colores oficial de ACTPet*
+
+![Paleta de Colores](../assets/chapter-3/colors.png)
+
+<a id="tabla-3-1"></a>
+
+**Tabla 3.1**
+
+*Especificación de la Paleta de Colores de ACTPet*
+
+| Nombre / Tono | Código Hex | Rol en el Sistema | Justificación y Aplicación |
+| :--- | :--- | :--- | :--- |
+| **Azul Noche (Slate 900)** | `#0F172A` | Color de Estructura y Texto | Aporta contraste y firmeza. Se utiliza en barras de navegación, encabezados y textos principales. |
+| **Índigo (Indigo 600)** | `#4F46E5` | Color Secundario / Acento | Se aplica en botones secundarios y elementos destacados, con texto blanco. |
+| **Azul Principal (Blue 600)** | `#2563EB` | Color Primario | Color institucional principal. Transmite confianza y seguridad. Se utiliza en botones de acción principal, con texto blanco. |
+| **Celeste (Sky 500)** | `#0EA5E9` | Estado Informativo | Se utiliza en avisos informativos, con texto `#0F172A`. |
+| **Verde Esmeralda (Emerald 500)** | `#10B981` | Salud y Bienestar | Identifica contenidos relacionados con la salud y el cuidado de la mascota, con texto `#0F172A`. |
+| **Blanco Hielo (Slate 50)** | `#F8FAFC` | Color de Fondo / Superficie | Fondo suave para tarjetas, formularios y módulos web. |
+
+Los estados de confirmación y error utilizan los colores estándar de la plataforma.
+
+##### Tipografía (Typography)
+La [Figura 3.4](#figura-3-4) identifica la especificación tipográfica adoptada para la Plataforma Web y la Aplicación Móvil (Android).
+
+<a id="figura-3-4"></a>
+
+**Figura 3.4**
+
+*Reglas tipográficas para Web y Android*
+
+<img src="../assets/chapter-3/typography.png" alt="Especificación Tipográfica" width="400">
+
+* **Plataforma Web (Josefin Sans):** Se utiliza la fuente **Josefin Sans** para la jerarquía completa de la versión Web.
+  * **Heading One:** Josefin Sans - 40 px. Títulos de secciones principales.
+  * **Heading Two:** Josefin Sans - 32 px. Títulos de módulos.
+  * **Body Regular / Bold:** Josefin Sans - 16 px. Párrafos, tablas y descripciones.
+* **Aplicación Móvil Android (Josefin Sans):** Se utiliza la fuente **Josefin Sans** tanto en encabezados como en cuerpos de texto.
+  * **Heading One:** Josefin Sans - 40 px.
+  * **Heading Two:** Josefin Sans - 32 px.
+  * **Body Regular / Bold:** Josefin Sans - 14 px. Formularios, tarjetas y listas.
+
+##### Espaciado y Retícula (Spacing)
+La [Figura 3.5](#figura-3-5) identifica la unidad base de espaciado implementada en los componentes del sistema.
+
+<a id="figura-3-5"></a>
+
+**Figura 3.5**
+
+*Unidad base de espaciado (8 px)*
+
+<img src="../assets/chapter-3/spacing.png" alt="Unidad de Espaciado" width="200">
+
+* **Grid System (8 px):** Todo el diseño de componentes, *paddings*, márgenes y áreas táctiles se calcula en múltiplos de **8 px** (8px, 16px, 24px, 32px, 48px). Esto favorece que los botones y demás elementos interactivos de la aplicación móvil tengan un tamaño cómodo para tocar.
 ### 3.1.2. Information Architecture
 
 #### 3.1.2.1. Organization Systems
