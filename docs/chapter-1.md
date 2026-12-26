@@ -8,6 +8,41 @@
 
 ### 1.2.1. Antecedentes y problemática
 
+La gestión veterinaria comprende las tareas que sostienen la atención de un animal más allá del acto médico: programar citas, identificar al paciente y a su dueño, registrar la historia clínica y dar seguimiento a los tratamientos. El software que integra estas tareas se conoce en la literatura como PIMS (*Practice Information Management System*). Una revisión sobre informática veterinaria recoge una encuesta limitada de 2014 en la que el 80 % de los participantes ya usaba un PIMS, pero advierte que las historias de la mayoría de perros y gatos se guardan como texto libre, que los datos quedan aislados entre instituciones y consultorios privados, y que los formatos inconsistentes dificultan integrarlos (Lustgarten et al., 2020).
+
+En el Perú, la demanda de estos servicios es amplia y crece. Según el INEI, el 64,0 % de los hogares tenía al menos una mascota en 2025: el 52,2 % tenía perros y el 33,0 %, gatos. Los hogares que gastaron en servicios veterinarios pasaron del 19,5 % en 2024 al 25,5 % en 2025, el mayor aumento entre los tipos de gasto analizados. En conjunto, los hogares destinaron a estos servicios S/ 33,2 millones al mes, un 10,7 % más que el año anterior (INEI, 2026b).
+
+Simultáneamente, la comunicación digital ya es habitual en la población: en el cuarto trimestre de 2025, el 91,2 % de los usuarios de internet de 6 y más años lo empleó para comunicarse por correo, mensajería instantánea o redes sociales (INEI, 2026a). Lo que no siempre se digitalizó fue la administración de la veterinaria. Cinco tesis realizadas en clínicas de Lima, Carabayllo, Chimbote, Sullana y Abancay entre 2017 y 2024 encontraron citas o historias clínicas registradas a mano (Gordillo Silva y Talavera Pacheco, 2023; Herrera Vásquez, 2017; Reyes Solís, 2024; Ramos More y Torres Juárez, 2024; Farfán Saavedra y Aliaga Coronado, 2024). Cada estudio analiza un solo establecimiento, por lo que sus cifras no representan a todo el sector, pero describen el mismo problema en ciudades distintas.
+
+Al analizar esta situación mediante la técnica de las 5 W's y 2 H's se identifican los siguientes elementos:
+
+**Who (Quiénes):** El médico veterinario, cuya productividad disminuye cuando la historia clínica se extravía o tarda en encontrarse, y el dueño de la mascota, que percibe desinterés por la salud de su animal y pierde confianza en la clínica (Herrera Vásquez, 2017). También el personal de recepción, que programa las citas por teléfono o en persona (Ramos More y Torres Juárez, 2024). De forma indirecta, el problema alcanza al propietario del negocio, pues la falta de uso de la historia clínica se asocia con pérdida de tiempo y de clientes (Farfán Saavedra y Aliaga Coronado, 2024).
+
+**What (Qué):** La problemática radica en la falta de un registro único, completo y disponible de la atención veterinaria. En la clínica María Auxiliadora, de Lima, las historias se archivaban en folios y gavetas desordenadas, con historias duplicadas, datos perdidos y letra ilegible. Además, la clínica no tenía un control conjunto de los pacientes de sus dos locales (Gordillo Silva y Talavera Pacheco, 2023). En Orejitas Vet, de Chimbote, también se duplicaban historias y se perdía el control de las vacunas, que se anotaban en cartillas (Reyes Solís, 2024).
+
+**When (Cuándo):** Al programar una cita, cuando se forman filas de espera en la recepción (Ramos More y Torres Juárez, 2024), y al atender a un paciente que regresa, cuando se debe buscar su historia o volver a ingresar sus datos y los de su dueño (Reyes Solís, 2024). Se repite con los cuidados periódicos: el 75,8 % de los hogares con perros de tres meses o más los vacuna cada año contra la rabia (INEI, 2026b), y cada dosis requiere un registro que pueda consultarse después.
+
+**Where (Dónde):** En clínicas veterinarias del Perú, con casos documentados en Lima, Carabayllo, Chimbote, Sullana y Abancay. Operativamente, el problema reside en la recepción, donde las citas se anotan en un cuadernillo (Ramos More y Torres Juárez, 2024), y en el archivo físico, donde se guardan y buscan las historias clínicas (Gordillo Silva y Talavera Pacheco, 2023).
+
+**Why (Por qué):** Porque las clínicas mantienen registros manuales y las herramientas disponibles presentan barreras. Un informe de mercado señala que los costos de licencia, equipos, implementación y capacitación pueden limitar la adopción de este software, sobre todo en establecimientos pequeños (Stratistics Market Research Consulting, 2026). El código abierto no siempre elimina esa barrera: OpenVPMS se descarga gratis, pero su uso en una veterinaria exige una suscripción anual (OpenVPMS, s. f.). OpenVPM sí se publica con licencia libre AGPLv3, pero su documentación está en inglés y advierte que el formato regional no implica una interfaz traducida (evangauer, s. f.).
+
+**How (Cómo):** El dueño llama o acude a la clínica y el personal anota la cita en un cuadernillo, que puede perderse y es difícil de corregir (Ramos More y Torres Juárez, 2024). Los datos del paciente se toman a mano, se archivan en folios y se guardan en gavetas (Gordillo Silva y Talavera Pacheco, 2023). En la siguiente visita, el personal busca la historia. Si no la encuentra, ingresa otra vez la información, lo que genera duplicados (Reyes Solís, 2024), o la atención se retrasa y aumenta el riesgo de confusiones y decisiones equivocadas (Herrera Vásquez, 2017).
+
+**How Much (Cuánto):** El problema se dimensiona con tres magnitudes:
+
+- **La demanda.** El 25,5 % de los hogares peruanos gastó en servicios veterinarios en 2025, por un total de S/ 33,2 millones al mes (INEI, 2026b). La cifra mide el gasto en estos servicios, no cuántas clínicas trabajan con registros manuales.
+- **El mercado del software veterinario.** El mercado mundial de software de gestión para veterinarias se estima en USD 0,9 mil millones en 2026 y se proyecta en USD 1,9 mil millones hacia 2034, con una tasa de crecimiento anual compuesta de 10,1 % (Stratistics Market Research Consulting, 2026). Es la estimación de un solo proveedor y no mide el mercado peruano.
+- **El costo operativo del registro manual.** Los estudios midieron estos indicadores antes y después de implementar un sistema web:
+
+| Clínica | Indicador | Con registro manual | Con sistema web |
+| --- | --- | --- | --- |
+| María Auxiliadora, Lima (Gordillo Silva y Talavera Pacheco, 2023) | Parte del tiempo de atención dedicada a buscar la historia clínica | 36,17 % | 11,00 % |
+| María Auxiliadora, Lima (Gordillo Silva y Talavera Pacheco, 2023) | Tasa de pérdida de información de historias clínicas | 46,01 % | 11,33 % |
+| Mascotas Club, Carabayllo (Herrera Vásquez, 2017) | Eficacia en la búsqueda de historias clínicas | 60,85 % | 99,28 % |
+| Bamby Vet, Sullana (Ramos More y Torres Juárez, 2024) | Tiempo promedio de registro de una cita | Valor de referencia | 83,14 % menos |
+
+De este análisis se desprende que el problema no es la falta de demanda ni la ausencia de software veterinario, sino la falta de un registro centralizado que una veterinaria peruana pueda adoptar y sostener con sus propios recursos. Dicho vacío produce tres consecuencias concretas: el tiempo de atención que se pierde buscando información, que en una clínica de Lima superó la tercera parte del total; la pérdida o duplicación de historias clínicas, que expone al veterinario a decidir con datos incompletos; y la desconfianza del dueño, que no percibe un control adecuado de la salud de su mascota. Frente a ello, ACTPet se plantea como un software open source de gestión veterinaria que cada establecimiento pueda usar y adaptar sin depender de una licencia costosa.
+
 ### 1.2.2. Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements

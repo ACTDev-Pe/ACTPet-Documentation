@@ -76,3 +76,5 @@
   - [4.1.2. Source Code Management](docs/chapter-4.md#412-source-code-management)
   - [4.1.3. Source Code Style Guide & Conventions](docs/chapter-4.md#413-source-code-style-guide--conventions)
   - [4.1.4. Software Deployment Configuration](docs/chapter-4.md#414-software-deployment-configuration)
+
+### [Referencias](docs/references.md)
