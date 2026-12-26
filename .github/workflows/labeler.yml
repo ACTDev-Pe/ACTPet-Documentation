@@ -1,0 +1,22 @@
+name: Etiquetas por capítulo
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  label:
+    name: Etiquetar
+    # En pull requests desde un fork, GitHub no da permiso para etiquetar
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write # Para crear las etiquetas que aún no existen
+    steps:
+      # Las etiquetas están en .github/labeler.yml
+      - uses: actions/labeler@v7
+        with:
+          sync-labels: true
