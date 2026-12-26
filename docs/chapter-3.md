@@ -5,6 +5,7 @@
 ### 3.1.1. Style Guidelines
 
 #### 3.1.1.1. General Style Guidelines
+
 La [Figura 3.1](#figura-3-1) identifica el isotipo y logotipo corporativo de ACTPet. La [Figura 3.2](#figura-3-2) identifica las dimensiones del tono de comunicación y lenguaje aplicado en las plataformas. ACTPet es un proyecto de código abierto, gratuito y de libre uso.
 
 <a id="figura-3-1"></a>
@@ -28,6 +29,7 @@ La [Figura 3.1](#figura-3-1) identifica el isotipo y logotipo corporativo de ACT
 * **Language (Serio, Formal, Respetuoso y Directo):** El lenguaje es serio y formal, trata al usuario con respeto y comunica la información de forma directa, sin ambigüedades ni modismos.
 
 ##### Paleta de Colores (Colors)
+
 La [Figura 3.3](#figura-3-3) identifica la paleta de colores corporativa. La [Tabla 3.1](#tabla-3-1) permite comparar los códigos hexadecimales, roles y la justificación de uso en la interfaz.
 
 <a id="figura-3-3"></a>
@@ -56,6 +58,7 @@ La [Figura 3.3](#figura-3-3) identifica la paleta de colores corporativa. La [Ta
 Los estados de confirmación y error utilizan los colores estándar de la plataforma.
 
 ##### Tipografía (Typography)
+
 La [Figura 3.4](#figura-3-4) identifica la especificación tipográfica adoptada para la Plataforma Web y la Aplicación Móvil (Android).
 
 <a id="figura-3-4"></a>
@@ -76,6 +79,7 @@ La [Figura 3.4](#figura-3-4) identifica la especificación tipográfica adoptada
   * **Body Regular / Bold:** Josefin Sans - 14 px. Formularios, tarjetas y listas.
 
 ##### Espaciado y Retícula (Spacing)
+
 La [Figura 3.5](#figura-3-5) identifica la unidad base de espaciado implementada en los componentes del sistema.
 
 <a id="figura-3-5"></a>
@@ -87,6 +91,7 @@ La [Figura 3.5](#figura-3-5) identifica la unidad base de espaciado implementada
 <img src="../assets/chapter-3/spacing.png" alt="Unidad de Espaciado" width="200">
 
 * **Grid System (8 px):** Todo el diseño de componentes, *paddings*, márgenes y áreas táctiles se calcula en múltiplos de **8 px** (8px, 16px, 24px, 32px, 48px). Esto favorece que los botones y demás elementos interactivos de la aplicación móvil tengan un tamaño cómodo para tocar.
+
 ### 3.1.2. Information Architecture
 
 #### 3.1.2.1. Organization Systems
