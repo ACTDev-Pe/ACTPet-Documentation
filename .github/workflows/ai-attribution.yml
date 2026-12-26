@@ -1,0 +1,92 @@
+name: Sin atribución a IA
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  ai-attribution:
+    name: Commits y pull request
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Buscar atribuciones a IA
+        shell: python
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          import os
+          import re
+          import subprocess
+          import sys
+
+          # Nombres que casi siempre se refieren a una herramienta
+          TOOLS = (
+              r"claude[ -]code|claude[ -](?:opus|sonnet|haiku|fable)|anthropic|openai|chat ?gpt|gpt-?\d"
+              r"|(?:github )?copilot|codex|gemini|cursor|windsurf|codeium|tabnine|aider"
+          )
+          # Nombres que también pueden ser de una persona
+          SHARED = r"claude|devin|jules|junie"
+          AI = r"artificial intelligence|inteligencia artificial|ai|ia|llm"
+
+          EMAILS = (
+              r"@anthropic\.com|@openai\.com|@cursor\.com|@aider\.chat|junie@jetbrains\.com"
+              r"|\bcopilot@users\.noreply\.github\.com|copilot-swe-agent|devin-ai-integration"
+              r"|google-labs-jules|gemini-code-assist|chatgpt-codex-connector"
+          )
+          LINKS = r"claude\.(?:ai|com)/(?:code|claude-code|share)|chatgpt\.com/|cursor\.com/|devin\.ai/|gemini\.google\.com/"
+          TRAILER = r"^[ \t]*(?:[\w-]+-by|made-with|generated-with)[ \t]*:[ \t]*"
+          VERB = (
+              r"\b(?:generated|created|written|made|assisted|authored|built|produced"
+              r"|generad[oa]s?|cread[oa]s?|escrit[oa]s?|hech[oa]s?|asistid[oa]s?|elaborad[oa]s?|redactad[oa]s?)"
+              r"\s+(?:with|by|using|via|con|por|usando|mediante)\s+"
+              r"(?:(?:the )?help (?:of|from) |(?:la )?(?:ayuda|asistencia) de )?(?:an? |la |una )?\W{0,3}"
+          )
+
+          PATTERNS = [
+              EMAILS,
+              LINKS,
+              r"^[ \t]*claude-session[ \t]*:",
+              TRAILER + rf"(?:{TOOLS}|{AI})\b",
+              TRAILER + rf"(?:{SHARED})[ \t]*(?:<|:|$)",
+              VERB + rf"(?:{TOOLS}|{SHARED}|{AI})\b",
+          ]
+          PATTERNS = [re.compile(p, re.IGNORECASE | re.MULTILINE) for p in PATTERNS]
+
+
+          def has_attribution(text):
+              return any(p.search(text) for p in PATTERNS)
+
+
+          problems = []
+          if has_attribution(os.environ.get("PR_TITLE", "")):
+              problems.append("El título del pull request")
+          if has_attribution(os.environ.get("PR_BODY", "").replace("\r", "")):
+              problems.append("La descripción del pull request")
+
+          commits = f"{os.environ['BASE_SHA']}..{os.environ['HEAD_SHA']}"
+          log = subprocess.run(
+              ["git", "log", "-z", "--format=%h%n%an <%ae>%n%cn <%ce>%n%B", commits],
+              check=True, capture_output=True, encoding="utf-8", errors="replace",
+          ).stdout
+          for entry in filter(None, log.split("\0")):
+              sha, author, committer, message = entry.split("\n", 3)
+              if has_attribution(message):
+                  problems.append(f"El mensaje del commit {sha}")
+              if re.search(EMAILS, f"{author}\n{committer}", re.IGNORECASE):
+                  problems.append(f"El autor del commit {sha}")
+
+          for problem in problems:
+              print(f"::error::{problem} contiene una atribución a IA. Quítala y vuelve a intentarlo.")
+          if problems:
+              sys.exit(1)
+          print("No se encontraron atribuciones a IA.")
