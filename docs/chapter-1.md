@@ -100,6 +100,24 @@ Las metas son objetivos propuestos por el equipo. Los valores de referencia prov
 5. Ningún paciente que regresa se registra por segunda vez, cuando hoy la ficha que no se encuentra obliga a ingresar de nuevo sus datos (Reyes Solís, 2024).
 6. Las clínicas piloto siguen usando ACTPet al terminar el periodo de prueba, sin volver al registro en papel.
 
+**User Assumptions**
+
+1. Los usuarios que interactúan con el sistema son dos: el médico veterinario y el administrador de la clínica, ambos descritos en la sección [1.3. Segmentos objetivo](#13-segmentos-objetivo).
+2. El administrador es el tomador de decisión principal para la adopción; el veterinario es quien más depende de la calidad de la información registrada.
+3. En las clínicas más pequeñas, una misma persona cumple ambos papeles y necesita pasar de la agenda a la historia clínica sin cambiar de herramienta.
+4. Ambos usan el teléfono y la mensajería con soltura, pero no todos han trabajado antes con un software de gestión veterinaria.
+5. Ambos abandonarían una herramienta que les tome más tiempo que escribir en papel durante la consulta.
+6. Los dueños de las mascotas seguirán comunicándose con la clínica por los canales que ya usan, sin necesidad de entrar a ACTPet.
+
+**User Outcome and Benefit Assumptions**
+
+1. El veterinario quiere conocer los antecedentes, tratamientos y vacunas del paciente antes de decidir, sin depender de una ficha extraviada o ilegible.
+2. El veterinario quiere dedicar a la atención el tiempo que hoy pierde buscando o volviendo a escribir información.
+3. El veterinario quiere que lo que registra quede disponible para la siguiente visita, aunque la atienda otro colega.
+4. El administrador quiere ver en un solo lugar las citas del día, y poder reprogramarlas o cancelarlas sin tachar un cuadernillo.
+5. El administrador quiere evitar fichas duplicadas y datos incompletos de pacientes y dueños.
+6. Ambos quieren transmitir al dueño que la clínica lleva un control ordenado de la salud de su mascota.
+
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 #### 1.2.2.4. Lean UX Canvas
