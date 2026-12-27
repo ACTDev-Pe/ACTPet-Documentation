@@ -83,11 +83,12 @@ A partir del análisis del dominio del problema se enuncian las creencias que so
 
 1. Existe un número suficiente de clínicas veterinarias pequeñas en el Perú que todavía registran citas e historias clínicas a mano y que estarían dispuestas a cambiar de método.
 2. Los sustitutos reales de ACTPet son el cuadernillo, el folio y la cartilla de vacunas, y no otros programas de gestión veterinaria.
-3. El administrador de la clínica decide con qué herramienta se trabaja, de modo que la adopción puede conseguirse convenciéndolo a él y no a cada veterinario por separado.
+3. El administrador y el veterinario deciden juntos si la clínica adopta la herramienta, de modo que ACTPet debe demostrar su valor tanto en la gestión como en la consulta.
 4. Ofrecer ACTPet como software de código abierto, gratuito y en español elimina las barreras de licencia e idioma que limitan la adopción de otras alternativas.
-5. El costo de alojar el servicio SaaS puede mantenerse lo bastante bajo como para sostener la oferta gratuita durante el proyecto, y las contribuciones de la comunidad ayudarán a mantener el software después.
-6. Limitar el acceso al personal de la clínica, sin un portal para los dueños de las mascotas, simplifica el producto sin restarle valor en su primera versión.
-7. El equipo cuenta con las capacidades técnicas y el tiempo necesarios para construir y sostener la aplicación y la landing page dentro del ciclo académico.
+5. Los servicios de hosting gratuitos bastan para publicar y operar ACTPet durante el proyecto, y sus límites de uso y almacenamiento no impiden el trabajo de una clínica pequeña.
+6. Al ser un proyecto de código abierto, una clínica o un colaborador puede alojar su propia instancia si necesita más capacidad que la del hosting gratuito.
+7. Limitar el acceso al personal de la clínica, sin un portal para los dueños de las mascotas, simplifica el producto sin restarle valor en su primera versión.
+8. El equipo cuenta con las capacidades técnicas y el tiempo necesarios para construir y sostener la aplicación y la landing page dentro del ciclo académico.
 
 **Business Outcome Assumptions**
 
