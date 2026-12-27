@@ -39,7 +39,6 @@ El equipo aplica GitFlow (Driessen, 2010). La Tabla 4.3 define las ramas, su ori
 
 Los mensajes de commit siguen Conventional Commits con la estructura `<type>[optional scope][!]: <description>`, por ejemplo `docs(chapter-1): add problem statement` y `fix(reservations): reject unavailable lots`. Las versiones siguen Semantic Versioning con el formato `MAJOR.MINOR.PATCH`, que distingue cambios incompatibles, funcionalidades compatibles y correcciones compatibles.
 
-
 ### 4.1.3. Source Code Style Guide & Conventions
 
 ### 4.1.4. Software Deployment Configuration
