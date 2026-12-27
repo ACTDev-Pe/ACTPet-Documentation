@@ -1,5 +1,6 @@
 # Referencias
 
+- Castillo Ojeda, P. M. (2017). [*Caracterización de la oferta de los servicios veterinarios en los centros veterinarios del distrito de Ate - Lima*](https://repositorio.upch.edu.pe/bitstreams/4c9c4820-374d-4ac9-a4d7-889c75c29a57/download) [Tesis de título profesional, Universidad Peruana Cayetano Heredia].
 - evangauer. (s. f.). [*OpenVPM*](https://github.com/evangauer/openvpm) [Repositorio de software]. GitHub.
 - Farfán Saavedra, J. M. y Aliaga Coronado, C. Y. (2024). [*Aplicación Web y su influencia en la gestión de historias clínicas en la veterinaria Doky Pets, Abancay - 2023*](https://repositorio.utea.edu.pe/server/api/core/bitstreams/77c7905a-1512-4aa2-82bd-5d0dfd89f0ea/content) [Tesis de título profesional, Universidad Tecnológica de los Andes].
 - Gordillo Silva, P. D. y Talavera Pacheco, D. M. (2023). [*Sistema web para la gestión de historias clínicas del área de administración de la clínica veterinaria "María Auxiliadora", Lima, 2023*](https://repositorio.ucv.edu.pe/bitstream/20.500.12692/137903/1/Gordillo_SPD-Talavera_PDM-SD.pdf) [Tesis de título profesional, Universidad César Vallejo].
