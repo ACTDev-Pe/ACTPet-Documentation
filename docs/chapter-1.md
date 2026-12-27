@@ -118,6 +118,15 @@ Las metas son objetivos propuestos por el equipo. Los valores de referencia prov
 5. El administrador quiere evitar fichas duplicadas y datos incompletos de pacientes y dueños.
 6. Ambos quieren transmitir al dueño que la clínica lleva un control ordenado de la salud de su mascota.
 
+**Feature Assumptions**
+
+- **F1.** Una agenda digital que permita programar, reprogramar y cancelar citas sustituye el cuadernillo de la recepción y evita que se pierda el registro.
+- **F2.** Un registro único que vincule a cada mascota con su dueño evita volver a ingresar los datos y crear fichas duplicadas.
+- **F3.** Una historia clínica digital, ordenada por fecha y con campos definidos, permite al veterinario conocer los antecedentes sin descifrar anotaciones a mano.
+- **F4.** Un buscador por nombre de la mascota o de su dueño permite encontrar la historia de un paciente que regresa en menos de 30 segundos.
+- **F5.** Un control de vacunas que muestre las dosis aplicadas y las próximas fechas sustituye la cartilla como única fuente de información de la clínica.
+- **F6.** Un acceso diferenciado para veterinarios y administradores muestra a cada uno lo que necesita para su trabajo y protege la información clínica.
+
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 #### 1.2.2.4. Lean UX Canvas
