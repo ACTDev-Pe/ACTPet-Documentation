@@ -77,6 +77,18 @@ Sabremos que hemos tenido éxito cuando veamos que al menos el 80 % de las atenc
 
 #### 1.2.2.2. Lean UX Assumptions
 
+A partir del análisis del dominio del problema se enuncian las creencias que sostienen la propuesta, agrupadas en los cinco tipos de assumptions del Lean UX Process. Cada una es una afirmación que el equipo da por cierta sin haberla comprobado todavía y que, por tanto, debe validarse a lo largo del proyecto.
+
+**Business Assumptions**
+
+1. Existe un número suficiente de clínicas veterinarias pequeñas en el Perú que todavía registran citas e historias clínicas a mano y que estarían dispuestas a cambiar de método.
+2. Los sustitutos reales de ACTPet son el cuadernillo, el folio y la cartilla de vacunas, y no otros programas de gestión veterinaria.
+3. El administrador de la clínica decide con qué herramienta se trabaja, de modo que la adopción puede conseguirse convenciéndolo a él y no a cada veterinario por separado.
+4. Ofrecer ACTPet como software de código abierto, gratuito y en español elimina las barreras de licencia e idioma que limitan la adopción de otras alternativas.
+5. El costo de alojar el servicio SaaS puede mantenerse lo bastante bajo como para sostener la oferta gratuita durante el proyecto, y las contribuciones de la comunidad ayudarán a mantener el software después.
+6. Limitar el acceso al personal de la clínica, sin un portal para los dueños de las mascotas, simplifica el producto sin restarle valor en su primera versión.
+7. El equipo cuenta con las capacidades técnicas y el tiempo necesarios para construir y sostener la aplicación y la landing page dentro del ciclo académico.
+
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 #### 1.2.2.4. Lean UX Canvas
