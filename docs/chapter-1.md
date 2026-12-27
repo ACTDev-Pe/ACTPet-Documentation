@@ -65,6 +65,16 @@ De este análisis se desprende que el problema no es la falta de demanda ni la a
 
 #### 1.2.2.1. Lean UX Problem Statements
 
+El estado actual de la gestión de clínicas veterinarias en el Perú se ha centrado principalmente en registrar citas e historias clínicas a mano, en cuadernillos, folios y cartillas, como muestran los casos documentados en Lima, Carabayllo, Chimbote, Sullana y Abancay.
+
+Lo que los productos y servicios existentes no logran resolver es la necesidad de un registro único, completo y disponible que una clínica pequeña pueda adoptar y sostener con sus propios recursos, debido a los costos de licencia, implementación y capacitación, y a que algunas alternativas abiertas exigen una suscripción o tienen su documentación en inglés.
+
+Nuestro producto, ACTPet, abordará esta brecha mediante una solución SaaS en español que centralice las citas, los datos del paciente y de su dueño, las historias clínicas y el control de vacunas.
+
+Nuestro enfoque inicial serán los veterinarios y administradores de clínicas veterinarias pequeñas del Perú que aún trabajan con registros manuales.
+
+Sabremos que hemos tenido éxito cuando veamos que al menos el 80 % de las atenciones se registra en ACTPet y no en papel, los veterinarios encuentran la historia de un paciente que regresa en menos de 30 segundos y los administradores consultan la agenda en ACTPet cada día laborable.
+
 #### 1.2.2.2. Lean UX Assumptions
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
