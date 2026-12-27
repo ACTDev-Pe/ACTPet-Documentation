@@ -128,7 +128,11 @@ El proyecto no contará con clínicas piloto, por lo que estas metas se comproba
 - **F3.** Una historia clínica digital, ordenada por fecha y con campos definidos, permite al veterinario conocer los antecedentes sin descifrar anotaciones a mano.
 - **F4.** Un buscador por nombre de la mascota o de su dueño permite encontrar la historia de un paciente que regresa en menos de 30 segundos.
 - **F5.** Un control de vacunas que muestre las dosis aplicadas y las próximas fechas sustituye la cartilla como única fuente de información de la clínica.
-- **F6.** Un acceso diferenciado para veterinarios y administradores muestra a cada uno lo que necesita para su trabajo y protege la información clínica.
+- **F6.** Un acceso diferenciado para veterinarios, administradores y personal de recepción muestra a cada uno lo que necesita para su trabajo y protege la información clínica.
+- **F7.** Un sistema de recordatorios que avise al personal sobre citas y vacunas próximas evita que el seguimiento dependa de la memoria o de revisar fichas.
+- **F8.** Un inventario de vacunas, medicamentos e insumos, con avisos de nivel mínimo y de vencimiento, ayuda al administrador a reponerlos a tiempo.
+- **F9.** Un panel de recepción que registre la llegada de cada paciente y muestre su estado (en espera, en atención o atendido) ordena la espera y avisa al veterinario quién sigue.
+- **F10.** Una lista diaria de contactos, donde recepción marque qué citas se confirmaron, reprogramaron o cancelaron, permite aprovechar los horarios que quedan libres.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
