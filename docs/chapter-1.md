@@ -89,6 +89,17 @@ A partir del análisis del dominio del problema se enuncian las creencias que so
 6. Limitar el acceso al personal de la clínica, sin un portal para los dueños de las mascotas, simplifica el producto sin restarle valor en su primera versión.
 7. El equipo cuenta con las capacidades técnicas y el tiempo necesarios para construir y sostener la aplicación y la landing page dentro del ciclo académico.
 
+**Business Outcome Assumptions**
+
+Las metas son objetivos propuestos por el equipo. Los valores de referencia provienen de los estudios citados en la sección [1.2.1](#121-antecedentes-y-problemática).
+
+1. Al menos el 80 % de las atenciones de cada clínica piloto se registra en ACTPet y no en papel.
+2. El veterinario encuentra la historia de un paciente que regresa en menos de 30 segundos. Como referencia, en una clínica de Lima la búsqueda manual consumía el 36,17 % del tiempo de atención (Gordillo Silva y Talavera Pacheco, 2023).
+3. El administrador consulta la agenda en ACTPet cada día laborable, sin llevar un cuadernillo paralelo.
+4. Toda historia clínica registrada en ACTPet puede localizarse cuando se necesita. Como referencia, la eficacia de la búsqueda manual en una clínica de Carabayllo era de 60,85 % (Herrera Vásquez, 2017).
+5. Ningún paciente que regresa se registra por segunda vez, cuando hoy la ficha que no se encuentra obliga a ingresar de nuevo sus datos (Reyes Solís, 2024).
+6. Las clínicas piloto siguen usando ACTPet al terminar el periodo de prueba, sin volver al registro en papel.
+
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 #### 1.2.2.4. Lean UX Canvas
