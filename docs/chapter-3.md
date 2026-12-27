@@ -4,6 +4,8 @@
 
 ### 3.1.1. Style Guidelines
 
+Las guías de estilo de ACTPet definen la identidad visual, la paleta de colores, la tipografía y el espaciado utilizados en la plataforma web y la aplicación móvil.
+
 #### 3.1.1.1. General Style Guidelines
 
 La [Figura 3.1](#figura-3-1) identifica el isotipo y logotipo corporativo de ACTPet. La [Figura 3.2](#figura-3-2) identifica las dimensiones del tono de comunicación y lenguaje aplicado en las plataformas. ACTPet es un proyecto de código abierto, gratuito y de libre uso.
