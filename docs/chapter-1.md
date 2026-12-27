@@ -161,3 +161,13 @@ Este segmento se describe por el negocio que dirige, pues no se encontraron estu
 En lo psicográfico, se asume que es práctico y cuidadoso con los gastos: adopta una herramienta si resuelve un problema visible y no añade costos ni trabajo. Sus principales molestias son las citas anotadas en un cuadernillo que puede perderse y es difícil de corregir (Ramos More y Torres Juárez, 2024), las fichas duplicadas y la falta de una visión conjunta de los pacientes. Le preocupa que las esperas y el desorden terminen alejando a los clientes.
 
 A nivel tecnográfico, su punto de partida es el papel. Los seis centros encuestados en Ate guardaban sus historias clínicas en archivos físicos y solo uno usaba además un software veterinario; cinco de los seis controlaban sus ventas a mano (Castillo Ojeda, 2017). No busca un sistema corporativo complejo, sino una solución gratuita y en español, que pueda empezar a usar sin contratar personal técnico y que le permita ver en un mismo lugar la actividad del día y las existencias de vacunas, medicamentos e insumos.
+
+**El personal de recepción**
+
+Es el primer contacto del dueño con la clínica: responde llamadas, programa las citas, recibe a los pacientes y ubica sus registros. En la clínica Bamby Vet, de Sullana, esta labor se realizaba por teléfono o en persona y con un cuadernillo, lo que generaba extensas filas de espera (Ramos More y Torres Juárez, 2024). En ACTPet actúa como usuario final (*End User*) y es quien más tiempo pasa en la agenda. No decide la adopción, pero de su registro inicial depende que el veterinario y el administrador encuentren datos correctos.
+
+Este segmento se describe por su función, pues no se encontraron estudios sobre la edad, el sexo o la formación de este personal en el Perú. Tampoco existe siempre como un puesto separado: en la encuesta de Ate, cinco de los seis centros contaban con un ayudante de veterinaria, pero dos funcionaban con un solo trabajador (Castillo Ojeda, 2017). En esos casos, el veterinario o el administrador asume la recepción.
+
+En lo psicográfico, se asume que valora el orden y el buen trato, y que trabaja bajo presión cuando coinciden las llamadas con las personas que esperan. Su principal molestia es corregir citas en un cuadernillo, buscar fichas que no aparecen y volver a pedir al dueño datos que ya había entregado. Le preocupa recibir los reclamos por demoras que no puede controlar.
+
+A nivel tecnográfico, se asume que maneja con soltura el teléfono y la mensajería, aunque su herramienta de trabajo siga siendo el papel. Necesita una pantalla clara con las citas del día, un registro rápido para pacientes nuevos y avisos sobre a quién contactar, sin acceso a información clínica que no requiere para su labor.
