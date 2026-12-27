@@ -77,8 +77,97 @@ Sabremos que hemos tenido éxito cuando veamos que al menos el 80 % de las atenc
 
 #### 1.2.2.2. Lean UX Assumptions
 
+A partir del análisis del dominio del problema se enuncian las creencias que sostienen la propuesta, agrupadas en los cinco tipos de assumptions del Lean UX Process. Cada una es una afirmación que el equipo da por cierta sin haberla comprobado todavía y que, por tanto, debe validarse a lo largo del proyecto.
+
+**Business Assumptions**
+
+1. Existe un número suficiente de clínicas veterinarias pequeñas en el Perú que todavía registran citas e historias clínicas a mano y que estarían dispuestas a cambiar de método.
+2. Los sustitutos reales de ACTPet son el cuadernillo, el folio y la cartilla de vacunas, y no otros programas de gestión veterinaria.
+3. El administrador y el veterinario deciden juntos si la clínica adopta la herramienta, de modo que ACTPet debe demostrar su valor tanto en la gestión como en la consulta.
+4. Ofrecer ACTPet como software de código abierto, gratuito y en español elimina las barreras de licencia e idioma que limitan la adopción de otras alternativas.
+5. Los servicios de hosting gratuitos bastan para publicar y operar ACTPet durante el proyecto, y sus límites de uso y almacenamiento no impiden el trabajo de una clínica pequeña.
+6. Al ser un proyecto de código abierto, una clínica o un colaborador puede alojar su propia instancia si necesita más capacidad que la del hosting gratuito.
+7. Limitar el acceso al personal de la clínica, sin un portal para los dueños de las mascotas, simplifica el producto sin restarle valor en su primera versión.
+8. El equipo cuenta con las capacidades técnicas y el tiempo necesarios para construir y sostener la aplicación y la landing page dentro del ciclo académico.
+
+**Business Outcome Assumptions**
+
+El proyecto no contará con clínicas piloto, por lo que estas metas se comprobarán en pruebas del producto con datos ficticios. Los valores de referencia provienen de los estudios citados en la sección [1.2.1](#121-antecedentes-y-problemática). Las metas de uso real del Problem Statement, como registrar el 80 % de las atenciones en ACTPet, solo podrán medirse cuando una clínica adopte la herramienta.
+
+1. El recorrido completo de una atención, desde la cita hasta la siguiente visita, puede realizarse en ACTPet sin recurrir a un registro en papel.
+2. La historia de un paciente que regresa se encuentra en menos de 30 segundos. Como referencia, en una clínica de Lima la búsqueda manual consumía el 36,17 % del tiempo de atención (Gordillo Silva y Talavera Pacheco, 2023).
+3. El 100 % de las historias registradas en las pruebas puede localizarse con el buscador. Como referencia, la eficacia de la búsqueda manual en una clínica de Carabayllo era de 60,85 % (Herrera Vásquez, 2017).
+4. El sistema advierte cuando se intenta registrar por segunda vez al mismo paciente, cuando hoy la ficha que no se encuentra obliga a ingresar de nuevo sus datos (Reyes Solís, 2024).
+5. Toda cita o vacuna próxima de las pruebas genera su recordatorio para el personal en la fecha prevista.
+6. Todo producto que llega a su nivel mínimo en el inventario genera un aviso antes de agotarse.
+
+**User Assumptions**
+
+1. Los usuarios que interactúan con el sistema son tres: el médico veterinario, el administrador de la clínica y el personal de recepción, descritos en la sección [1.3. Segmentos objetivo](#13-segmentos-objetivo).
+2. El administrador y el veterinario comparten la decisión de adoptar la herramienta; el personal de recepción no la elige, pero la usa durante toda la jornada.
+3. En las clínicas más pequeñas, una misma persona cumple dos o tres de estos papeles y necesita pasar de la agenda a la historia clínica sin cambiar de herramienta.
+4. Los tres usan el teléfono y la mensajería con soltura, pero no todos han trabajado antes con un software de gestión veterinaria.
+5. Los tres abandonarían una herramienta que les tome más tiempo que escribir en papel mientras atienden.
+6. Los dueños de las mascotas seguirán comunicándose con la clínica por los canales que ya usan, sin necesidad de entrar a ACTPet.
+
+**User Outcome and Benefit Assumptions**
+
+1. El veterinario quiere conocer los antecedentes, tratamientos y vacunas del paciente antes de decidir, sin depender de una ficha extraviada o ilegible.
+2. El veterinario quiere dedicar a la atención el tiempo que hoy pierde buscando o volviendo a escribir información.
+3. El veterinario quiere que lo que registra quede disponible para la siguiente visita, aunque la atienda otro colega.
+4. El administrador quiere tener una visión conjunta de la actividad de la clínica, sin reunir datos de varios cuadernillos.
+5. El administrador quiere saber qué vacunas, medicamentos e insumos quedan, y cuáles están por agotarse o vencer, antes de que falten en una atención.
+6. El personal de recepción quiere programar, reprogramar y cancelar citas sin tachar un cuadernillo ni hacer esperar a quien está en el mostrador.
+7. El personal de recepción quiere saber a qué dueños debe contactar por una cita o una vacuna próxima, sin revisar las fichas una por una.
+8. Los tres quieren transmitir al dueño que la clínica lleva un control ordenado de la salud de su mascota.
+
+**Feature Assumptions**
+
+- **F1.** Una agenda digital que permita programar, reprogramar y cancelar citas sustituye el cuadernillo de la recepción y evita que se pierda el registro.
+- **F2.** Un registro único que vincule a cada mascota con su dueño evita volver a ingresar los datos y crear fichas duplicadas.
+- **F3.** Una historia clínica digital, ordenada por fecha y con campos definidos, permite al veterinario conocer los antecedentes sin descifrar anotaciones a mano.
+- **F4.** Un buscador por nombre de la mascota o de su dueño permite encontrar la historia de un paciente que regresa en menos de 30 segundos.
+- **F5.** Un control de vacunas que muestre las dosis aplicadas y las próximas fechas sustituye la cartilla como única fuente de información de la clínica.
+- **F6.** Un acceso diferenciado para veterinarios, administradores y personal de recepción muestra a cada uno lo que necesita para su trabajo y protege la información clínica.
+- **F7.** Un sistema de recordatorios que avise al personal sobre citas y vacunas próximas evita que el seguimiento dependa de la memoria o de revisar fichas.
+- **F8.** Un inventario de vacunas, medicamentos e insumos, con avisos de nivel mínimo y de vencimiento, ayuda al administrador a reponerlos a tiempo.
+- **F9.** Un panel de recepción que registre la llegada de cada paciente y muestre su estado (en espera, en atención o atendido) ordena la espera y avisa al veterinario quién sigue.
+- **F10.** Una lista diaria de contactos, donde recepción marque qué citas se confirmaron, reprogramaron o cancelaron, permite aprovechar los horarios que quedan libres.
+
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 #### 1.2.2.4. Lean UX Canvas
 
 ## 1.3. Segmentos objetivo
+
+ACTPet se dirige a tres segmentos dentro de las clínicas veterinarias pequeñas del Perú que aún trabajan con registros manuales: el médico veterinario, el administrador de la clínica y el personal de recepción. Los perfiles se elaboraron con fuentes secundarias, sin entrevistas propias. Los estudios citados son en su mayoría de Lima y de muestras pequeñas, por lo que orientan cada perfil, pero no representan a todo el país. Las necesidades y actitudes descritas sin cita son supuestos del equipo.
+
+**El médico veterinario**
+
+Es el responsable de la atención clínica: evalúa al paciente, decide el tratamiento, aplica las vacunas y registra lo realizado. Su trabajo depende de conocer los antecedentes del animal, pero en las clínicas con registros manuales esa información puede estar extraviada, incompleta o ser ilegible. En ACTPet consulta y actualiza la historia clínica en cada atención, y de la calidad de su registro depende el valor de la herramienta para toda la clínica. Por eso comparte con el administrador la decisión de adoptarla.
+
+Demográficamente, abarca a hombres y mujeres con título profesional que atienden animales de compañía. Una encuesta a 151 médicos veterinarios de Lima Metropolitana encontró una edad promedio de 33,0 años, en un rango de 24 a 65, y 7,1 años de ejercicio profesional en promedio. El 56,3 % eran mujeres, y el 21,8 % contaba además con la especialidad en animales de compañía (Hurtado et al., 2020). Se trata, por tanto, de un grupo mayoritariamente joven y con pocos años de ejercicio.
+
+En lo psicográfico, se asume que valora la precisión y el bienestar del paciente por encima de las tareas administrativas. Su mayor frustración es perder tiempo de consulta buscando una ficha o reconstruyendo antecedentes. En una clínica de Carabayllo, el registro manual se asoció con extravíos, confusiones, decisiones equivocadas y demoras que reducían la productividad de los médicos (Herrera Vásquez, 2017). Le preocupa también que el dueño interprete ese desorden como falta de interés por su mascota.
+
+A nivel tecnográfico, pertenece a una población habituada al teléfono: el 89,2 % de los usuarios de internet del país se conecta por celular, frente al 17,3 % que usa laptop y el 13,5 % que usa computadora (INEI, 2026a). Esa familiaridad no implica experiencia con software clínico. Necesita una herramienta en español que le permita encontrar una historia en segundos y registrar la atención con pocos pasos, sin interrumpir la consulta.
+
+**El administrador de la clínica veterinaria**
+
+Es quien mantiene la clínica en funcionamiento: supervisa la agenda, controla los insumos, coordina al personal y responde por la calidad del servicio. Puede ser el propietario, un encargado o el propio veterinario, sobre todo en los establecimientos más pequeños. Al definir cómo se organiza el trabajo, comparte con el veterinario la decisión de adoptar ACTPet.
+
+Este segmento se describe por el negocio que dirige, pues no se encontraron estudios sobre la edad o el sexo de los administradores. Una encuesta a los propietarios o encargados de seis centros veterinarios formales de Ate, en Lima, muestra equipos reducidos, de uno a cinco trabajadores, y cinco de los seis centros con un solo médico veterinario. Todos funcionaban en locales alquilados, atendían de lunes a sábado y su jornada más frecuente era de 11,5 horas diarias (Castillo Ojeda, 2017).
+
+En lo psicográfico, se asume que es práctico y cuidadoso con los gastos: adopta una herramienta si resuelve un problema visible y no añade costos ni trabajo. Sus principales molestias son las citas anotadas en un cuadernillo que puede perderse y es difícil de corregir (Ramos More y Torres Juárez, 2024), las fichas duplicadas y la falta de una visión conjunta de los pacientes. Le preocupa que las esperas y el desorden terminen alejando a los clientes.
+
+A nivel tecnográfico, su punto de partida es el papel. Los seis centros encuestados en Ate guardaban sus historias clínicas en archivos físicos y solo uno usaba además un software veterinario; cinco de los seis controlaban sus ventas a mano (Castillo Ojeda, 2017). No busca un sistema corporativo complejo, sino una solución gratuita y en español, que pueda empezar a usar sin contratar personal técnico y que le permita ver en un mismo lugar la actividad del día y las existencias de vacunas, medicamentos e insumos.
+
+**El personal de recepción**
+
+Es el primer contacto del dueño con la clínica: responde llamadas, programa las citas, recibe a los pacientes y ubica sus registros. En la clínica Bamby Vet, de Sullana, esta labor se realizaba por teléfono o en persona y con un cuadernillo, lo que generaba extensas filas de espera (Ramos More y Torres Juárez, 2024). En ACTPet actúa como usuario final (*End User*) y es quien más tiempo pasa en la agenda. No decide la adopción, pero de su registro inicial depende que el veterinario y el administrador encuentren datos correctos.
+
+Este segmento se describe por su función, pues no se encontraron estudios sobre la edad, el sexo o la formación de este personal en el Perú. Tampoco existe siempre como un puesto separado: en la encuesta de Ate, cinco de los seis centros contaban con un ayudante de veterinaria, pero dos funcionaban con un solo trabajador (Castillo Ojeda, 2017). En esos casos, el veterinario o el administrador asume la recepción.
+
+En lo psicográfico, se asume que valora el orden y el buen trato, y que trabaja bajo presión cuando coinciden las llamadas con las personas que esperan. Su principal molestia es corregir citas en un cuadernillo, buscar fichas que no aparecen y volver a pedir al dueño datos que ya había entregado. Le preocupa recibir los reclamos por demoras que no puede controlar.
+
+A nivel tecnográfico, se asume que maneja con soltura el teléfono y la mensajería, aunque su herramienta de trabajo siga siendo el papel. Necesita una pantalla clara con las citas del día, un registro rápido para pacientes nuevos y avisos sobre a quién contactar, sin acceso a información clínica que no requiere para su labor.
