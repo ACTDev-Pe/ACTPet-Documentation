@@ -132,3 +132,15 @@ Las metas son objetivos propuestos por el equipo. Los valores de referencia prov
 #### 1.2.2.4. Lean UX Canvas
 
 ## 1.3. Segmentos objetivo
+
+ACTPet se dirige a dos segmentos dentro de las clínicas veterinarias pequeñas del Perú que aún trabajan con registros manuales: el médico veterinario y el administrador de la clínica. Los datos citados provienen de estudios realizados en Lima, por lo que orientan el perfil de cada segmento, pero no representan a todo el país. Las necesidades y actitudes descritas sin cita son supuestos del equipo que deben validarse en entrevistas.
+
+**El médico veterinario**
+
+Es el responsable de la atención clínica: evalúa al paciente, decide el tratamiento, aplica las vacunas y registra lo realizado. Su trabajo depende de conocer los antecedentes del animal, pero en las clínicas con registros manuales esa información puede estar extraviada, incompleta o ser ilegible. En ACTPet actúa como usuario final (*End User*): consulta y actualiza la historia clínica en cada atención, y de la calidad de su registro depende el valor de la herramienta para toda la clínica.
+
+Demográficamente, abarca a hombres y mujeres con título profesional que atienden animales de compañía. Una encuesta a 151 médicos veterinarios de Lima Metropolitana encontró una edad promedio de 33,0 años, en un rango de 24 a 65, y 7,1 años de ejercicio profesional en promedio. El 56,3 % eran mujeres, y el 21,8 % contaba además con la especialidad en animales de compañía (Hurtado et al., 2020). Se trata, por tanto, de un grupo mayoritariamente joven y con pocos años de ejercicio.
+
+En lo psicográfico, se asume que valora la precisión y el bienestar del paciente por encima de las tareas administrativas. Su mayor frustración es perder tiempo de consulta buscando una ficha o reconstruyendo antecedentes. En una clínica de Carabayllo, el registro manual se asoció con extravíos, confusiones, decisiones equivocadas y demoras que reducían la productividad de los médicos (Herrera Vásquez, 2017). Le preocupa también que el dueño interprete ese desorden como falta de interés por su mascota.
+
+A nivel tecnográfico, pertenece a una población habituada al teléfono: el 89,2 % de los usuarios de internet del país se conecta por celular, frente al 17,3 % que usa laptop y el 13,5 % que usa computadora (INEI, 2026a). Esa familiaridad no implica experiencia con software clínico. Necesita una herramienta en español que le permita encontrar una historia en segundos y registrar la atención con pocos pasos, sin interrumpir la consulta.
