@@ -103,11 +103,11 @@ El proyecto no contará con clínicas piloto, por lo que estas metas se comproba
 
 **User Assumptions**
 
-1. Los usuarios que interactúan con el sistema son dos: el médico veterinario y el administrador de la clínica, ambos descritos en la sección [1.3. Segmentos objetivo](#13-segmentos-objetivo).
-2. El administrador es el tomador de decisión principal para la adopción; el veterinario es quien más depende de la calidad de la información registrada.
-3. En las clínicas más pequeñas, una misma persona cumple ambos papeles y necesita pasar de la agenda a la historia clínica sin cambiar de herramienta.
-4. Ambos usan el teléfono y la mensajería con soltura, pero no todos han trabajado antes con un software de gestión veterinaria.
-5. Ambos abandonarían una herramienta que les tome más tiempo que escribir en papel durante la consulta.
+1. Los usuarios que interactúan con el sistema son tres: el médico veterinario, el administrador de la clínica y el personal de recepción, descritos en la sección [1.3. Segmentos objetivo](#13-segmentos-objetivo).
+2. El administrador y el veterinario comparten la decisión de adoptar la herramienta; el personal de recepción no la elige, pero la usa durante toda la jornada.
+3. En las clínicas más pequeñas, una misma persona cumple dos o tres de estos papeles y necesita pasar de la agenda a la historia clínica sin cambiar de herramienta.
+4. Los tres usan el teléfono y la mensajería con soltura, pero no todos han trabajado antes con un software de gestión veterinaria.
+5. Los tres abandonarían una herramienta que les tome más tiempo que escribir en papel mientras atienden.
 6. Los dueños de las mascotas seguirán comunicándose con la clínica por los canales que ya usan, sin necesidad de entrar a ACTPet.
 
 **User Outcome and Benefit Assumptions**
@@ -115,9 +115,11 @@ El proyecto no contará con clínicas piloto, por lo que estas metas se comproba
 1. El veterinario quiere conocer los antecedentes, tratamientos y vacunas del paciente antes de decidir, sin depender de una ficha extraviada o ilegible.
 2. El veterinario quiere dedicar a la atención el tiempo que hoy pierde buscando o volviendo a escribir información.
 3. El veterinario quiere que lo que registra quede disponible para la siguiente visita, aunque la atienda otro colega.
-4. El administrador quiere ver en un solo lugar las citas del día, y poder reprogramarlas o cancelarlas sin tachar un cuadernillo.
-5. El administrador quiere evitar fichas duplicadas y datos incompletos de pacientes y dueños.
-6. Ambos quieren transmitir al dueño que la clínica lleva un control ordenado de la salud de su mascota.
+4. El administrador quiere tener una visión conjunta de la actividad de la clínica, sin reunir datos de varios cuadernillos.
+5. El administrador quiere saber qué vacunas, medicamentos e insumos quedan, y cuáles están por agotarse o vencer, antes de que falten en una atención.
+6. El personal de recepción quiere programar, reprogramar y cancelar citas sin tachar un cuadernillo ni hacer esperar a quien está en el mostrador.
+7. El personal de recepción quiere saber a qué dueños debe contactar por una cita o una vacuna próxima, sin revisar las fichas una por una.
+8. Los tres quieren transmitir al dueño que la clínica lleva un control ordenado de la salud de su mascota.
 
 **Feature Assumptions**
 
