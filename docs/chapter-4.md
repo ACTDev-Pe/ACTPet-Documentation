@@ -8,9 +8,7 @@
 
 ### 4.1.2. Source Code Management
 
-Git registra las modificaciones y GitHub aloja los repositorios de la organización del equipo. El repositorio de los Web Services conserva el código y las pruebas unitarias y de integración. La [Tabla 4.2](#tabla-4-2) identifica el repositorio de cada producto.
-
-<a id="tabla-4-2"></a>
+Git registra las modificaciones y GitHub aloja los repositorios de la organización del equipo. El repositorio de los Web Services conserva el código y las pruebas unitarias y de integración. La Tabla 4.2 identifica el repositorio de cada producto.
 
 **Tabla 4.2**
 
@@ -18,12 +16,10 @@ Git registra las modificaciones y GitHub aloja los repositorios de la organizaci
 
 | Producto | Repositorio | Contenido relevante |
 |:---|:---|:---|
-| Landing Page | []() |  |
-| Web Services | []() |  |
+| Landing Page |  |  |
+| Web Services |  |  |
 
-El equipo aplica GitFlow (Driessen, 2010). La [Tabla 4.3](#tabla-4-3) define las ramas, su origen, su integración y la convención de nombres.
-
-<a id="tabla-4-3"></a>
+El equipo aplica GitFlow (Driessen, 2010). La Tabla 4.3 define las ramas, su origen, su integración y la convención de nombres.
 
 **Tabla 4.3**
 
