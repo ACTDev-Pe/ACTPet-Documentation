@@ -115,6 +115,26 @@ La organización del contenido en ACTPet separa la información pública (Landin
 
 #### 3.1.2.2. Labelling Systems
 
+Las etiquetas se han estandarizado para mantener un lenguaje ubicuo (Ubiquitous Language) del dominio veterinario, buscando simplicidad y evitando ambigüedades para los veterinarios, administradores y el personal de recepción.
+
+**Landing Page**
+
+* **Inicio:** Presentación de ACTPet y su propuesta de valor.
+* **Funcionalidades:** Descripción de las herramientas del sistema.
+* **Iniciar Sesión:** Acceso para el personal de la clínica.
+
+**Aplicación Web**
+
+* **Agenda:** Vista de las citas programadas por día y horario.
+* **Nueva Cita:** Acción para programar una cita.
+* **Recepción:** Panel que registra la llegada de cada paciente y muestra su estado.
+* **Pacientes:** Registro de las mascotas y sus dueños.
+* **Historia Clínica:** Antecedentes, atenciones y tratamientos del paciente.
+* **Vacunas:** Dosis aplicadas y próximas fechas.
+* **Recordatorios:** Avisos sobre citas y vacunas próximas.
+* **Lista de Contactos:** Dueños que se deben contactar para confirmar o reprogramar citas.
+* **Inventario:** Control de vacunas, medicamentos e insumos.
+
 #### 3.1.2.3. SEO Tags and Meta Tags
 
 #### 3.1.2.4. Searching Systems
