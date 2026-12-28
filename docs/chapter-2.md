@@ -114,6 +114,1119 @@ La [Tabla 2.3](#tabla-2-3) sintetiza la relación entre cada estrategia, los com
 
 ### 2.4.1. User Stories
 
+Las historias se redactan desde la perspectiva de los tres segmentos objetivo: **veterinario**, **administrador** y **recepcionista**; se usa **personal de la clínica** cuando aplica a todos. El actor del landing page es el **visitante** y el de las Technical y Spike Stories es el **Developer**. Los criterios de aceptación siguen la estructura Gherkin (Dado, Cuando, Entonces). La prioridad es Alta para el recorrido principal de atención, Media para lo que lo complementa y Baja para lo que amplía la propuesta.
+
+#### Epics
+
+<table>
+  <caption>Epics del Product Backlog</caption>
+  <thead>
+    <tr>
+      <th>Epic ID</th>
+      <th>Nombre</th>
+      <th>Descripción</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>EP01</td>
+      <td>Acceso y roles</td>
+      <td>Registro de la clínica, inicio de sesión y permisos del personal.</td>
+    </tr>
+    <tr>
+      <td>EP02</td>
+      <td>Dueños y pacientes</td>
+      <td>Registro único de cada mascota vinculada con su dueño, y su búsqueda.</td>
+    </tr>
+    <tr>
+      <td>EP03</td>
+      <td>Agenda y citas</td>
+      <td>Programación, reprogramación y cancelación de citas.</td>
+    </tr>
+    <tr>
+      <td>EP04</td>
+      <td>Historia clínica</td>
+      <td>Registro y consulta cronológica de las atenciones.</td>
+    </tr>
+    <tr>
+      <td>EP05</td>
+      <td>Vacunas y recordatorios</td>
+      <td>Control de dosis, próximas fechas y avisos internos al personal.</td>
+    </tr>
+    <tr>
+      <td>EP06</td>
+      <td>Inventario</td>
+      <td>Existencias de vacunas, medicamentos e insumos, con sus avisos.</td>
+    </tr>
+    <tr>
+      <td>EP07</td>
+      <td>Panel de recepción</td>
+      <td>Llegada y estado de los pacientes, seguimiento de citas y actividad del día.</td>
+    </tr>
+    <tr>
+      <td>EP08</td>
+      <td>Landing page</td>
+      <td>Sitio web que presenta ACTPet y da acceso a la aplicación.</td>
+    </tr>
+    <tr>
+      <td>EP09</td>
+      <td>Servicios RESTful</td>
+      <td>Technical Stories de los servicios web de la aplicación.</td>
+    </tr>
+    <tr>
+      <td>EP10</td>
+      <td>Investigación técnica</td>
+      <td>Spike Stories para reducir la incertidumbre antes de implementar.</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Historias de usuario
+
+##### EP01 Acceso y roles
+
+<table>
+  <caption>US01. Registrar la clínica</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US01</td>
+      <td>Administrador</td>
+      <td>Alta</td>
+      <td>EP01</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Registrar la clínica</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como administrador, deseo registrar mi clínica, para empezar a gestionarla en ACTPet.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Registro correcto</b><br>Dada una clínica que no está registrada,<br>Cuando el administrador ingresa los datos de la clínica y de su cuenta,<br>Entonces el sistema crea la clínica y le asigna el rol de administrador.<br><br><b>Escenario 2: Correo en uso</b><br>Dado un correo ya asociado a una cuenta,<br>Cuando el administrador intenta registrarse con él,<br>Entonces el sistema no crea la cuenta e informa que el correo está en uso.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US02. Iniciar sesión</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US02</td>
+      <td>Personal de la clínica</td>
+      <td>Alta</td>
+      <td>EP01</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Iniciar sesión</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como personal de la clínica, deseo iniciar sesión, para acceder a las funciones de mi rol.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Acceso correcto</b><br>Dada una cuenta activa,<br>Cuando el usuario ingresa su correo y contraseña correctos,<br>Entonces el sistema le da acceso a las funciones de su rol.<br><br><b>Escenario 2: Credenciales incorrectas</b><br>Dada una cuenta registrada,<br>Cuando el usuario ingresa datos incorrectos,<br>Entonces el sistema niega el acceso sin indicar cuál dato falló.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US03. Gestionar el personal y sus roles</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US03</td>
+      <td>Administrador</td>
+      <td>Alta</td>
+      <td>EP01</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Gestionar el personal y sus roles</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como administrador, deseo crear cuentas y asignar roles, para que cada persona vea solo lo que necesita.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Alta de personal</b><br>Dado un administrador autenticado,<br>Cuando registra a una persona y le asigna uno o más roles,<br>Entonces la cuenta queda activa con los permisos de esos roles.<br><br><b>Escenario 2: Cuenta desactivada</b><br>Dada una persona que dejó la clínica,<br>Cuando el administrador desactiva su cuenta,<br>Entonces la persona pierde el acceso y sus registros se conservan.<br><br><b>Escenario 3: Acceso no permitido</b><br>Dado un usuario con rol de recepcionista,<br>Cuando intenta consultar el detalle de una historia clínica,<br>Entonces el sistema niega el acceso.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP02 Dueños y pacientes
+
+<table>
+  <caption>US04. Registrar dueño y mascota</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US04</td>
+      <td>Recepcionista</td>
+      <td>Alta</td>
+      <td>EP02</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Registrar dueño y mascota</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo registrar al dueño y su mascota, para no volver a pedir sus datos.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Registro correcto</b><br>Dado un dueño y una mascota sin registro,<br>Cuando se ingresan sus datos obligatorios y la autorización de uso de datos personales,<br>Entonces el sistema crea ambos registros vinculados.<br><br><b>Escenario 2: Datos incompletos</b><br>Dado un formulario sin algún dato obligatorio o sin la autorización,<br>Cuando se intenta guardar,<br>Entonces el sistema no crea el registro e indica lo que falta.<br><br><b>Escenario 3: Otra mascota del mismo dueño</b><br>Dado un dueño registrado,<br>Cuando se agrega una mascota,<br>Entonces el sistema la vincula sin duplicar al dueño.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US05. Advertir fichas duplicadas</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US05</td>
+      <td>Recepcionista</td>
+      <td>Alta</td>
+      <td>EP02</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Advertir fichas duplicadas</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo saber si un paciente ya existe, para no crear fichas duplicadas.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Posible duplicado</b><br>Dado un paciente registrado,<br>Cuando se intenta registrar otro con el mismo nombre y dueño,<br>Entonces el sistema advierte la coincidencia y muestra la ficha existente antes de crear otra.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US06. Buscar un paciente</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US06</td>
+      <td>Personal de la clínica</td>
+      <td>Alta</td>
+      <td>EP02</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Buscar un paciente</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como personal de la clínica, deseo buscar por nombre de la mascota o del dueño, para ubicar su ficha rápidamente.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Con resultados</b><br>Dados pacientes registrados en la clínica,<br>Cuando el usuario busca por un nombre completo o parcial,<br>Entonces el sistema muestra las coincidencias con mascota y dueño en menos de 30 segundos.<br><br><b>Escenario 2: Sin resultados</b><br>Dado un nombre que no está registrado,<br>Cuando el usuario realiza la búsqueda,<br>Entonces el sistema informa que no hay coincidencias.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US07. Actualizar datos</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US07</td>
+      <td>Recepcionista</td>
+      <td>Media</td>
+      <td>EP02</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Actualizar datos</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo actualizar los datos del dueño y la mascota, para mantenerlos vigentes.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Actualización correcta</b><br>Dada una ficha registrada,<br>Cuando se modifican datos válidos,<br>Entonces el sistema guarda los cambios y conserva la historia clínica.<br><br><b>Escenario 2: Dato inválido</b><br>Dada una ficha registrada,<br>Cuando se ingresa un teléfono con formato inválido,<br>Entonces el sistema no guarda el cambio e indica el error.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP03 Agenda y citas
+
+<table>
+  <caption>US08. Programar una cita</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US08</td>
+      <td>Recepcionista</td>
+      <td>Alta</td>
+      <td>EP03</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Programar una cita</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo programar una cita, para reservar la atención de un paciente.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Horario disponible</b><br>Dado un paciente registrado y un veterinario disponible,<br>Cuando se programa la cita con fecha, hora y motivo,<br>Entonces el sistema la agrega a la agenda.<br><br><b>Escenario 2: Horario ocupado</b><br>Dado un veterinario con una cita en ese horario,<br>Cuando se intenta programar otra,<br>Entonces el sistema la rechaza e informa el cruce.<br><br><b>Escenario 3: Fecha pasada</b><br>Dada una fecha y hora anteriores a la actual,<br>Cuando se intenta programar la cita,<br>Entonces el sistema la rechaza.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US09. Reprogramar o cancelar una cita</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US09</td>
+      <td>Recepcionista</td>
+      <td>Alta</td>
+      <td>EP03</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Reprogramar o cancelar una cita</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo reprogramar o cancelar una cita, para mantener la agenda al día.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Reprogramación</b><br>Dada una cita pendiente,<br>Cuando se elige un nuevo horario disponible,<br>Entonces el sistema actualiza la cita y libera el horario anterior.<br><br><b>Escenario 2: Cancelación</b><br>Dada una cita pendiente,<br>Cuando se cancela,<br>Entonces el sistema libera el horario y conserva la cita como cancelada.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US10. Consultar mi agenda</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US10</td>
+      <td>Veterinario</td>
+      <td>Alta</td>
+      <td>EP03</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Consultar mi agenda</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo consultar mis citas, para preparar las atenciones.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Citas del día</b><br>Dadas citas programadas para el veterinario,<br>Cuando consulta una fecha,<br>Entonces el sistema las muestra ordenadas por hora.<br><br><b>Escenario 2: Sin citas</b><br>Dada una fecha sin citas,<br>Cuando consulta la agenda,<br>Entonces el sistema informa que no hay citas.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP04 Historia clínica
+
+<table>
+  <caption>US11. Registrar una atención</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US11</td>
+      <td>Veterinario</td>
+      <td>Alta</td>
+      <td>EP04</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Registrar una atención</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo registrar la atención, para que quede disponible en la siguiente visita.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Registro correcto</b><br>Dado un paciente registrado,<br>Cuando el veterinario ingresa motivo, diagnóstico y tratamiento,<br>Entonces el sistema guarda la atención con fecha y autor en su historia.<br><br><b>Escenario 2: Datos incompletos</b><br>Dada una atención sin motivo o sin diagnóstico,<br>Cuando intenta guardarla,<br>Entonces el sistema no la registra e indica lo que falta.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US12. Consultar la historia clínica</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US12</td>
+      <td>Veterinario</td>
+      <td>Alta</td>
+      <td>EP04</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Consultar la historia clínica</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo ver los antecedentes del paciente, para decidir con información completa.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Con antecedentes</b><br>Dado un paciente con atenciones previas,<br>Cuando el veterinario consulta su historia,<br>Entonces el sistema muestra las atenciones de la más reciente a la más antigua, incluidas las de otros veterinarios.<br><br><b>Escenario 2: Paciente nuevo</b><br>Dado un paciente sin atenciones,<br>Cuando consulta su historia,<br>Entonces el sistema informa que no tiene antecedentes.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US13. Corregir una atención</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US13</td>
+      <td>Veterinario</td>
+      <td>Media</td>
+      <td>EP04</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Corregir una atención</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo corregir una atención, para que la historia sea precisa.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Corrección con trazabilidad</b><br>Dada una atención registrada por el veterinario,<br>Cuando la modifica,<br>Entonces el sistema guarda el cambio con autor y fecha, y conserva la versión anterior.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP05 Vacunas y recordatorios
+
+<table>
+  <caption>US14. Registrar una vacuna</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US14</td>
+      <td>Veterinario</td>
+      <td>Alta</td>
+      <td>EP05</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Registrar una vacuna</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo registrar cada dosis y su próxima fecha, para controlar la vacunación.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Dosis aplicada</b><br>Dado un paciente registrado,<br>Cuando se registra la vacuna, la fecha de aplicación y la próxima dosis,<br>Entonces el sistema la agrega a su control de vacunas.<br><br><b>Escenario 2: Fecha incoherente</b><br>Dada una próxima fecha anterior o igual a la de aplicación,<br>Cuando se intenta guardar,<br>Entonces el sistema rechaza el registro.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US15. Consultar las vacunas</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US15</td>
+      <td>Veterinario</td>
+      <td>Media</td>
+      <td>EP05</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Consultar las vacunas</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo ver las vacunas de un paciente, para saber qué dosis corresponde.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Control de vacunas</b><br>Dado un paciente con dosis registradas,<br>Cuando se consulta su control,<br>Entonces el sistema muestra las dosis aplicadas y las próximas, señalando las vencidas.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US16. Recibir recordatorios</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US16</td>
+      <td>Recepcionista</td>
+      <td>Alta</td>
+      <td>EP05</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Recibir recordatorios</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo recibir avisos de citas y vacunas próximas, para hacer seguimiento sin revisar fichas.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Cita próxima</b><br>Dada una cita pendiente para el día siguiente,<br>Cuando llega la fecha del aviso,<br>Entonces el sistema genera un recordatorio para recepción.<br><br><b>Escenario 2: Vacuna próxima</b><br>Dada una dosis que vence en siete días,<br>Cuando llega la fecha del aviso,<br>Entonces el sistema genera un recordatorio con el paciente y el contacto del dueño.<br><br><b>Escenario 3: Cita cancelada</b><br>Dada una cita cancelada,<br>Cuando llega la fecha del aviso,<br>Entonces el sistema no genera el recordatorio.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP06 Inventario
+
+<table>
+  <caption>US17. Gestionar productos e inventario</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US17</td>
+      <td>Administrador</td>
+      <td>Baja</td>
+      <td>EP06</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Gestionar productos e inventario</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como administrador, deseo registrar productos y sus movimientos, para conocer las existencias.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Ingreso o salida</b><br>Dado un producto registrado,<br>Cuando se registra un movimiento válido,<br>Entonces el sistema actualiza la cantidad disponible.<br><br><b>Escenario 2: Stock insuficiente</b><br>Dada una salida mayor a la existencia,<br>Cuando se intenta registrar,<br>Entonces el sistema la rechaza.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US18. Recibir avisos de inventario</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US18</td>
+      <td>Administrador</td>
+      <td>Baja</td>
+      <td>EP06</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Recibir avisos de inventario</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como administrador, deseo recibir avisos de stock mínimo y vencimiento, para reponer a tiempo.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Stock mínimo</b><br>Dado un producto con nivel mínimo definido,<br>Cuando su existencia llega a ese nivel,<br>Entonces el sistema genera un aviso.<br><br><b>Escenario 2: Vencimiento próximo</b><br>Dado un lote que vence en 30 días o menos,<br>Cuando se revisa el inventario,<br>Entonces el sistema genera un aviso.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP07 Panel de recepción
+
+<table>
+  <caption>US19. Registrar la llegada y el estado</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US19</td>
+      <td>Recepcionista</td>
+      <td>Media</td>
+      <td>EP07</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Registrar la llegada y el estado</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo registrar la llegada y el estado de cada paciente, para ordenar la espera.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Llegada</b><br>Dada una cita del día,<br>Cuando se registra la llegada del paciente,<br>Entonces su estado pasa a en espera.<br><br><b>Escenario 2: Avance de la atención</b><br>Dado un paciente en espera,<br>Cuando el personal actualiza su estado,<br>Entonces pasa a en atención y luego a atendido.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US20. Saber quién sigue</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US20</td>
+      <td>Veterinario</td>
+      <td>Media</td>
+      <td>EP07</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Saber quién sigue</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como veterinario, deseo ver los pacientes en espera, para atenderlos en orden.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Lista de espera</b><br>Dados pacientes en espera,<br>Cuando el veterinario consulta el panel,<br>Entonces el sistema los muestra por orden de llegada.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US21. Gestionar la lista de contactos</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US21</td>
+      <td>Recepcionista</td>
+      <td>Media</td>
+      <td>EP07</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Gestionar la lista de contactos</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como recepcionista, deseo una lista diaria de dueños por contactar, para confirmar citas y aprovechar horarios libres.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Lista del día</b><br>Dadas citas próximas y vacunas por vencer,<br>Cuando recepción consulta la lista,<br>Entonces el sistema muestra los dueños, su contacto y el motivo.<br><br><b>Escenario 2: Resultado del contacto</b><br>Dado un dueño de la lista con cita,<br>Cuando recepción marca confirmada, reprogramada o cancelada,<br>Entonces el sistema actualiza la cita y la agenda.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US22. Ver la actividad del día</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US22</td>
+      <td>Administrador</td>
+      <td>Media</td>
+      <td>EP07</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Ver la actividad del día</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como administrador, deseo un resumen de la clínica, para supervisarla sin reunir registros.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Resumen diario</b><br>Dados registros del día,<br>Cuando el administrador consulta el resumen,<br>Entonces el sistema muestra citas por estado y avisos pendientes.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP08 Landing page
+
+<table>
+  <caption>US23. Conocer la propuesta</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US23</td>
+      <td>Visitante</td>
+      <td>Media</td>
+      <td>EP08</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Conocer la propuesta</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como visitante, deseo conocer qué ofrece ACTPet, para decidir si sirve a mi clínica.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Propuesta de valor</b><br>Dado un visitante en el landing page,<br>Cuando recorre el contenido,<br>Entonces encuentra el problema que resuelve, sus funciones por rol y que es gratuito y open source.<br><br><b>Escenario 2: Distintos dispositivos</b><br>Dado un visitante con teléfono o computadora,<br>Cuando ingresa al sitio,<br>Entonces puede leer todo el contenido.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>US24. Acceder a ACTPet</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US24</td>
+      <td>Visitante</td>
+      <td>Media</td>
+      <td>EP08</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Acceder a ACTPet</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como visitante, deseo acceder a la aplicación y al código, para probar la solución.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Acceso a la aplicación</b><br>Dado un visitante en el landing page,<br>Cuando elige comenzar,<br>Entonces llega al registro o inicio de sesión.<br><br><b>Escenario 2: Acceso al repositorio</b><br>Dado un visitante interesado en el código,<br>Cuando elige ver el proyecto,<br>Entonces llega al repositorio público y a su guía de instalación.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP09 Servicios RESTful
+
+<table>
+  <caption>TS01. Servicio de autenticación</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS01</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Servicio de autenticación</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo endpoints de autenticación, para identificar al usuario, su clínica y sus roles.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Inicio correcto</b><br>Dadas credenciales válidas,<br>Cuando se envía POST /api/v1/authentication/sign-in,<br>Entonces responde 200 OK con un token.<br><br><b>Escenario 2: Credenciales inválidas</b><br>Dadas credenciales incorrectas,<br>Cuando se envía la solicitud,<br>Entonces responde 401 Unauthorized.<br><br><b>Escenario 3: Sin permiso</b><br>Dado un token cuyo rol no permite la operación,<br>Cuando se solicita el recurso,<br>Entonces responde 403 Forbidden.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>TS02. Servicio de pacientes</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS02</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Servicio de pacientes</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo endpoints de dueños y pacientes, para registrarlos y buscarlos.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Creación</b><br>Dados datos válidos,<br>Cuando se envía POST /api/v1/patients,<br>Entonces responde 201 Created con el paciente.<br><br><b>Escenario 2: Búsqueda aislada por clínica</b><br>Dados pacientes de dos clínicas,<br>Cuando se envía GET /api/v1/patients?name=valor,<br>Entonces responde 200 OK solo con los de la clínica del usuario.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>TS03. Servicio de citas</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS03</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Servicio de citas</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo endpoints de citas, para gestionar la agenda.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Creación</b><br>Dado un horario disponible,<br>Cuando se envía POST /api/v1/appointments,<br>Entonces responde 201 Created.<br><br><b>Escenario 2: Cruce</b><br>Dado un horario ocupado,<br>Cuando se envía la solicitud,<br>Entonces responde 409 Conflict.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>TS04. Servicio de historia clínica y vacunas</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS04</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Servicio de historia clínica y vacunas</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo endpoints de atenciones y vacunas, para gestionar la información clínica.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Registro</b><br>Dado un veterinario autenticado y datos válidos,<br>Cuando se envía POST /api/v1/patients/{patientId}/medical-records,<br>Entonces responde 201 Created.<br><br><b>Escenario 2: Paciente inexistente</b><br>Dado un identificador que no existe,<br>Cuando se envía GET /api/v1/patients/{patientId}/vaccinations,<br>Entonces responde 404 Not Found.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>TS05. Servicio de inventario</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS05</td>
+      <td>Developer</td>
+      <td>Baja</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Servicio de inventario</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo endpoints de inventario, para registrar productos y movimientos.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Movimiento válido</b><br>Dado un producto con existencias,<br>Cuando se envía POST /api/v1/products/{productId}/movements,<br>Entonces responde 201 Created y actualiza la cantidad.<br><br><b>Escenario 2: Stock insuficiente</b><br>Dada una salida mayor a la existencia,<br>Cuando se envía la solicitud,<br>Entonces responde 409 Conflict.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>TS06. Despliegue autoalojado</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TS06</td>
+      <td>Developer</td>
+      <td>Media</td>
+      <td>EP09</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Despliegue autoalojado</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como desarrollador, deseo una configuración de despliegue documentada, para que una clínica o colaborador aloje su propia instancia.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Instalación desde cero</b><br>Dado un equipo con los requisitos indicados,<br>Cuando sigue la guía del repositorio,<br>Entonces la aplicación y la base de datos quedan operativas.</td>
+    </tr>
+  </tbody>
+</table>
+
+##### EP10 Investigación técnica
+
+<table>
+  <caption>SP01. Investigar la generación de recordatorios</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SP01</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP10</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Investigar la generación de recordatorios</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como equipo de desarrollo, deseo evaluar cómo generar recordatorios en hosting gratuito, para elegir una alternativa confiable.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Alternativas</b><br>Dado un servidor que se suspende por inactividad,<br>Cuando se comparan y prueban al menos dos alternativas en un máximo de 8 horas,<br>Entonces se documenta la elegida, sus límites y sus riesgos.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>SP02. Investigar el aislamiento de datos entre clínicas</caption>
+  <thead>
+    <tr>
+      <th>Story ID</th>
+      <th>User</th>
+      <th>Priority</th>
+      <th>Epic</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SP02</td>
+      <td>Developer</td>
+      <td>Alta</td>
+      <td>EP10</td>
+    </tr>
+    <tr>
+      <td><b>Title</b></td>
+      <td colspan="3">Investigar el aislamiento de datos entre clínicas</td>
+    </tr>
+    <tr>
+      <td><b>Description</b></td>
+      <td colspan="3">Como equipo de desarrollo, deseo evaluar cómo separar los datos de cada clínica, para evitar accesos cruzados.</td>
+    </tr>
+    <tr>
+      <td><b>Acceptance Criteria</b></td>
+      <td colspan="3"><b>Escenario 1: Prototipo</b><br>Dadas dos clínicas con datos ficticios,<br>Cuando se prototipa el filtrado con Entity Framework Core en un máximo de 8 horas,<br>Entonces se documenta el enfoque y se comprueba que una clínica no accede a datos de la otra.</td>
+    </tr>
+  </tbody>
+</table>
+
 ### 2.4.2. Impact Mapping
 
 ### 2.4.3. Product Backlog
