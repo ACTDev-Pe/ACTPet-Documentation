@@ -127,26 +127,82 @@ Los eventos de dominio se nombran en pasado y representan hechos del negocio. Lo
 
 ```mermaid
 flowchart LR
-    A["Dueño solicita atención por teléfono o en persona"] --> B["Personal: programar cita"]
-    B --> C["Cita programada"]
-    C --> D["Personal: registrar llegada"]
-    D --> E["Llegada del paciente registrada"]
-    E --> F["Personal: localizar registro; registrar paciente y dueño si son nuevos"]
-    F --> G["Veterinario: consultar antecedentes y registrar atención"]
-    G --> H["Atención registrada en la historia clínica"]
-    H --> I{"¿Se aplicó una vacuna?"}
-    I -->|Sí| J["Veterinario: registrar dosis aplicada"]
-    J --> K["Vacuna aplicada registrada"]
-    I -->|No| L["Seguimiento cuando corresponda"]
-    K --> L
-    L --> M["Sistema: generar recordatorio interno al llegar la fecha prevista"]
-    M --> N["Recordatorio generado"]
-    N --> O["Personal: contactar al dueño por los canales habituales"]
+    subgraph recorrido["Recorrido de atención propuesto — D1, D2 y D3"]
+        A["Dueño: solicita atención fuera de ACTPet"] --> B["Personal: programar cita"]
+        B --> C["Cita programada"]
+        C --> D["Personal: registrar llegada"]
+        D --> E["Llegada del paciente registrada"]
+        E --> F["Personal: localizar registro; registrar paciente y dueño si son nuevos"]
+        F --> G["Veterinario: consultar antecedentes y registrar atención"]
+        G --> H["Atención registrada en la historia clínica"]
+        H --> I{"¿Se aplicó una vacuna?"}
+        I -->|Sí| J["Veterinario: registrar dosis aplicada"]
+        J --> K["Vacuna aplicada registrada"]
+        I -->|No| L["Seguimiento cuando exista una fecha prevista"]
+        K --> L
+        L --> M["Sistema: generar recordatorio interno al llegar la fecha"]
+        M --> N["Recordatorio generado"]
+        N --> O["Personal: contactar al dueño fuera de ACTPet"]
+    end
+    subgraph inventario["Recorrido paralelo de inventario — supuesto F8 de D2"]
+        P["Administrador"] --> Q["Registrar existencias"]
+        Q --> R["Existencias registradas"]
+        R --> S["Sistema: evaluar mínimo y vencimiento"]
+        S -->|Si corresponde| T["Alerta de inventario generada"]
+    end
+    subgraph problemas["Problemas documentados — D1"]
+        U["Historias extraviadas o duplicadas; búsqueda lenta"]
+        V["Agenda manual difícil de corregir y filas de espera"]
+    end
+    subgraph dudas["Preguntas pendientes"]
+        W["H1: ¿Recepción es perfil independiente o función interna?"]
+        X["H2: ¿Cómo se resuelve una posible ficha duplicada?"]
+        Y["H3: ¿Qué acción descuenta insumos del inventario?"]
+        Z["H4: ¿Cómo se tratan inasistencias, horarios y anticipación de avisos?"]
+    end
+    subgraph oportunidades["Oportunidades propuestas — D2 y D4"]
+        AA["Centralizar la historia y reducir la búsqueda manual"]
+        AB["Ordenar agenda, seguimiento interno y control de insumos"]
+    end
+    U -.-> F
+    V -.-> B
+    W -.-> D
+    X -.-> F
+    Y -.-> Q
+    Z -.-> M
     classDef event fill:#ffe0b2,stroke:#a65b00,color:#1f1f1f;
-    class C,E,H,K,N event;
+    classDef actor fill:#fff59d,stroke:#827717,color:#1f1f1f;
+    classDef command fill:#bbdefb,stroke:#1565c0,color:#1f1f1f;
+    classDef policy fill:#d1c4e9,stroke:#5e35b1,color:#1f1f1f;
+    classDef problem fill:#ffcdd2,stroke:#c62828,color:#1f1f1f;
+    classDef hotspot fill:#f8bbd0,stroke:#ad1457,color:#1f1f1f;
+    classDef opportunity fill:#c8e6c9,stroke:#2e7d32,color:#1f1f1f;
+    class C,E,H,K,N,R,T event;
+    class A,P actor;
+    class B,D,F,G,J,O,Q command;
+    class M,S policy;
+    class U,V problem;
+    class W,X,Y,Z hotspot;
+    class AA,AB opportunity;
 ```
 
 La rama de vacunación solo ocurre cuando esa prestación corresponde. El seguimiento depende de que exista una cita o fecha de vacunación próxima; no se presupone que toda atención lo genere. El diagrama reúne las funciones descritas en D1–D3 como una secuencia propuesta, sin afirmar que los estudios observaron exactamente este flujo.
+
+**Organización visual y referencia previa**
+
+La separación visual entre actores, eventos, problemas, preguntas y oportunidades toma como referencia el [Big Picture EventStorming de Vetalis, sección 2.4](https://github.com/1ASI0729-2610-10177-Animatik-Vetalis/Vetalis-Report/blob/feature/chapter02/docs/chapter-02.md#24-big-picture-eventstorming), proyecto anterior aportado por un integrante. Se adapta su organización al alcance documentado de ACTPet; Vetalis no se utiliza como evidencia de entrevistas, validación o requisitos del proyecto actual. Sus funciones de pagos, facturación, hospitalización, IoT y acceso de dueños quedan fuera de esta propuesta.
+
+| Color y etiqueta | Significado en este tablero |
+| --- | --- |
+| Amarillo — actor | Persona que participa en el negocio; el dueño actúa fuera de ACTPet |
+| Azul — comando | Acción propuesta del personal, con el responsable indicado en la nota |
+| Naranja — evento | Hecho del negocio nombrado en pasado |
+| Morado — política | Reacción propuesta del sistema ante una fecha o condición |
+| Rojo — problema | Dificultad descrita en los antecedentes documentados |
+| Rosa — pregunta | Decisión abierta que no debe tratarse como regla aprobada |
+| Verde — oportunidad | Beneficio buscado, sin atribuirle resultados ya medidos |
+
+El color se acompaña de etiquetas para que el significado no dependa solo de la percepción cromática. Las líneas punteadas relacionan dudas y problemas con el recorrido; no establecen una secuencia temporal. El inventario se mantiene como recorrido paralelo, sin añadir un descuento automático de insumos desde la atención clínica. No se proponen sistemas externos porque la documentación actual no confirma una integración necesaria para este alcance.
 
 **Eventos, responsables y trazabilidad**
 
