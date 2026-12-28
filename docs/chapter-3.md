@@ -98,6 +98,21 @@ La [Figura 3.5](#figura-3-5) identifica la unidad base de espaciado implementada
 
 #### 3.1.2.1. Organization Systems
 
+La organización del contenido en ACTPet separa la información pública (Landing Page) del sistema de gestión, de acceso exclusivo para el personal de la clínica: veterinarios, administradores y personal de recepción.
+
+**Landing Page**
+
+* **Organización Jerárquica (Visual Hierarchy):** La información se presenta en este orden: Propuesta de valor -> Funcionalidades -> Acceso al sistema.
+
+**Aplicación Web**
+
+* **Categorización según audiencia:** Cada rol accede a lo que necesita para su trabajo. El veterinario a las historias clínicas y vacunas; el administrador a la agenda, el inventario y la actividad de la clínica; y recepción a las citas, el registro de pacientes y la lista de contactos.
+* **Organización por Tópicos:** La información se agrupa en módulos: Agenda, Pacientes y Dueños, Historias Clínicas, Vacunas, Recordatorios e Inventario.
+* **Organización Secuencial:** El registro de una atención sigue estos pasos: Registro del dueño y la mascota -> Cita -> Llegada a recepción -> Atención -> Actualización de la historia clínica.
+* **Organización Matricial:** La agenda cruza días y horarios para ubicar las citas y los espacios libres.
+* **Categorización Cronológica:** El historial clinico, las vacunas y los recordatorios se ordenan por fecha.
+* **Categorización por estado:** El panel de recepción agrupa a los pacientes en "En espera", "En atención" y "Atendido".
+
 #### 3.1.2.2. Labelling Systems
 
 #### 3.1.2.3. SEO Tags and Meta Tags
