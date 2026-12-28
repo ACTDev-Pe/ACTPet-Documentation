@@ -114,8 +114,6 @@ La [Tabla 2.3](#tabla-2-3) sintetiza la relación entre cada estrategia, los com
 
 ### 2.4.1. User Stories
 
-### 2.4.1. User Stories
-
 Las historias se redactan desde la perspectiva de los tres segmentos objetivo: **veterinario**, **administrador** y **recepcionista**; se usa **personal de la clínica** cuando aplica a todos. El actor del landing page es el **visitante** y el de las Technical y Spike Stories es el **Developer**. Los criterios de aceptación siguen la estructura Gherkin (Dado, Cuando, Entonces). La prioridad es Alta para el recorrido principal de atención, Media para lo que lo complementa y Baja para lo que amplía la propuesta.
 
 #### Epics
@@ -283,7 +281,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
   </tbody>
 </table>
 
-
 ##### EP02 Dueños y pacientes
 
 <table>
@@ -414,7 +411,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
   </tbody>
 </table>
 
-
 ##### EP03 Agenda y citas
 
 <table>
@@ -512,7 +508,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
     </tr>
   </tbody>
 </table>
-
 
 ##### EP04 Historia clínica
 
@@ -612,7 +607,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
   </tbody>
 </table>
 
-
 ##### EP05 Vacunas y recordatorios
 
 <table>
@@ -711,7 +705,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
   </tbody>
 </table>
 
-
 ##### EP06 Inventario
 
 <table>
@@ -777,7 +770,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
     </tr>
   </tbody>
 </table>
-
 
 ##### EP07 Panel de recepción
 
@@ -909,7 +901,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
   </tbody>
 </table>
 
-
 ##### EP08 Landing page
 
 <table>
@@ -975,7 +966,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
     </tr>
   </tbody>
 </table>
-
 
 ##### EP09 Servicios RESTful
 
@@ -1170,7 +1160,6 @@ Las historias se redactan desde la perspectiva de los tres segmentos objetivo: *
     </tr>
   </tbody>
 </table>
-
 
 ##### EP10 Investigación técnica
 
