@@ -97,7 +97,7 @@ El equipo de ACTDev desarrolla ACTPet con las herramientas de la siguiente tabla
       <td>Prueba manual de los endpoints con datos ficticios.</td>
     </tr>
     <tr>
-          <tr>
+    <tr>
       <td rowspan="6">Software Development</td>
       <td>Git</td>
       <td>Control de versiones local de los repositorios.</td>
@@ -140,8 +140,6 @@ El equipo de ACTDev desarrolla ACTPet con las herramientas de la siguiente tabla
     </tr>
   </tbody>
 </table>
-
-
 
 ### 4.1.2. Source Code Management
 
