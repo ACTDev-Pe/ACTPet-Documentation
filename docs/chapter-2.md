@@ -188,9 +188,9 @@ flowchart LR
 
 La rama de vacunación solo ocurre cuando esa prestación corresponde. El seguimiento depende de que exista una cita o fecha de vacunación próxima; no se presupone que toda atención lo genere. El diagrama reúne las funciones descritas en D1–D3 como una secuencia propuesta, sin afirmar que los estudios observaron exactamente este flujo.
 
-**Organización visual y referencia previa**
+**Organización visual del tablero**
 
-La separación visual entre actores, eventos, problemas, preguntas y oportunidades toma como referencia el [Big Picture EventStorming de Vetalis, sección 2.4](https://github.com/1ASI0729-2610-10177-Animatik-Vetalis/Vetalis-Report/blob/feature/chapter02/docs/chapter-02.md#24-big-picture-eventstorming), proyecto anterior aportado por un integrante. Se adapta su organización al alcance documentado de ACTPet; Vetalis no se utiliza como evidencia de entrevistas, validación o requisitos del proyecto actual. Sus funciones de pagos, facturación, hospitalización, IoT y acceso de dueños quedan fuera de esta propuesta.
+El tablero organiza el recorrido de ACTPet mediante actores, comandos, eventos, políticas, problemas, preguntas y oportunidades. Cada elemento se vincula con el alcance y las fuentes documentales indicadas en esta sección.
 
 | Color y etiqueta | Significado en este tablero |
 | --- | --- |
