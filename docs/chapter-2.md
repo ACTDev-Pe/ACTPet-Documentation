@@ -4,107 +4,147 @@
 
 ### 2.1.1. Análisis competitivo
 
-En el mercado de sistemas de gestión para clínicas veterinarias (*Practice Information Management Systems*, PIMS) con presencia en el Perú y Latinoamérica conviven tres grupos de alternativas frente a **ACTPet**: plataformas comerciales SaaS en la nube (**VetPraxis**, **OkVet** y **QVET**), soluciones de código abierto (**OpenVPM** y **OpenVPMS**) y el **registro manual en papel junto con hojas de cálculo**, que constituye el sustituto cotidiano en las clínicas veterinarias pequeñas del país. La [Tabla 2.1](#tabla-2-1) presenta el perfil general y el posicionamiento de cada alternativa.
+Antes de comparar alternativas, es necesario precisar el estado de **ACTPet**: se trata de una **propuesta en desarrollo académico (sin clínicas en producción)** orientada únicamente a la **gestión clínica y operativa interna** (no constituye una digitalización integral del negocio porque excluye, en su primera versión, la facturación electrónica ante la SUNAT y el portal para propietarios). En contraste, las soluciones analizadas —plataformas comerciales SaaS (**muvets**, **VetPraxis**, **OkVet** y **QVET**) y proyectos de código abierto (**OpenVPM** y **OpenVPMS**)— son productos operativos en uso.
+
+Tampoco existe un vacío absoluto de software accesible en el Perú: **muvets** ofrece una plataforma comercial en la nube con precios públicos desde S/ 100 al mes (y S/ 190 con facturación electrónica SUNAT), **VetPraxis** compite en clínicas pequeñas mediante su plan *Essential* (hasta 5 usuarios) y **OkVet** dispone de un plan gratuito con topes de uso. Por su parte, el **registro manual en papel y hojas de cálculo** se incluye como sustituto indirecto a partir de estudios de caso locales en Lima, Carabayllo, Chimbote, Sullana, Abancay y seis centros de Ate citados en el Capítulo I (Castillo Ojeda, 2017; Herrera Vásquez, 2017; Gordillo Silva y Talavera Pacheco, 2023; Farfán Saavedra y Aliaga Coronado, 2024; Ramos More y Torres Juárez, 2024; Reyes Solís, 2024). Al tratarse de muestras locales pequeñas, esos estudios documentan la existencia del problema, pero no constituyen una encuesta nacional ni permiten afirmar estadísticamente que el papel sea el competidor más extendido en todo el país.
+
+La [Tabla 2.1](#tabla-2-1) resume el perfil, el estado, el modelo de precios o licenciamiento y la fuente oficial de cada alternativa (consultadas el 28 de diciembre de 2026).
 
 <a id="tabla-2-1"></a>
 
 **Tabla 2.1**
 
-*Perfil general y posicionamiento de competidores frente a ACTPet*
+*Perfil general, modelo de precios y licenciamiento de competidores*
 
-| Solución | Tipo | Público objetivo | Modelo de precios y licencia | Idioma y alcance | Ventaja competitiva principal |
+| Solución | Estado y tipo | Público objetivo | Precios y licencia (fuente oficial) | Idioma y presencia | Fuente |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ACTPet (Propuesta)** | Directo (SaaS open source) | Clínicas veterinarias pequeñas del Perú (veterinario, administrador y recepción) | Gratuito, código abierto, sin cobro por usuario ni módulos esenciales bloqueados | Español; enfocado en el contexto peruano | Digitalización integral sin licencia, en español y enfocada en flujos esenciales del personal interno |
-| **VetPraxis** | Directo (SaaS comercial) | Clínicas veterinarias y redes multisede en Latinoamérica | Suscripción comercial; cotización personalizada según tamaño de clínica, usuarios y módulos (sin tarifa fija pública) | Español; presencia regional (incluye Perú) | Enfoque regional latinoamericano, soporte cercano e integración con mensajería y facturación local |
-| **OkVet** | Directo (SaaS comercial freemium) | Consultorios independientes, clínicas y hospitales veterinarios en Latinoamérica | Modelo freemium: plan gratuito con límites de uso y registros, más planes pagos en la nube | Español; amplia adopción en Latinoamérica | Barrera de entrada baja mediante versión gratuita inicial y módulos comerciales integrados |
-| **QVET** | Directo (SaaS comercial) | Clínicas medianas, hospitales veterinarios y grupos de centros | Suscripción comercial; presupuesto a medida según edición y cantidad de sedes (sin tarifa fija pública) | Español y otros idiomas; presencia en más de 30 países | Gran madurez en gestión hospitalaria, tienda, peluquería y analítica empresarial |
-| **OpenVPM** | Directo (Open source) | Clínicas y equipos con capacidad técnica para autoalojamiento | Código abierto gratuito al autoalojarse; opción gestionada en la nube bajo suscripción paga | Inglés; alcance global | Arquitectura moderna basada en API y posibilidad de despliegue propio sin licencia |
-| **OpenVPMS** | Directo (Open source) | Clínicas veterinarias con soporte técnico o membresía activa | Código abierto bajo modelo de membresía o suscripción paga para soporte y versiones oficiales | Inglés; alcance global | Trayectoria consolidada como proyecto sin fines de lucro con marco de gestión extensible |
-| **Registro manual y hojas de cálculo** | Sustituto indirecto | Clínicas veterinarias pequeñas que aún no adoptan un PIMS | Sin costo de licencia; costo operativo oculto por tiempo perdido, duplicados y extravío | Español; uso local inmediato | Cero curva de aprendizaje tecnológica y ausencia de desembolso inicial |
+| **ACTPet** | Propuesta en desarrollo (Open source) | Clínicas veterinarias pequeñas del Perú (veterinario, administrador y recepción) | Licencia abierta sin cobro por usuario ni por licencia; la clínica asume hosting si supera capas gratuitas | Español; enfocado en el Perú | Definición del equipo (Cap. I) |
+| **muvets** | Operativo (SaaS comercial) | Clínicas veterinarias y pet shops en el Perú | S/ 100/mes (S/ 1,000/año) sin facturación electrónica; S/ 190/mes (S/ 1,900/año) con SUNAT (500 comprobantes/mes); usuarios ilimitados, 15 GB, IGV incluido, sin permanencia; 10 % de descuento para colegiados del CMVDL | Español; Perú | [muvets.com](https://muvets.com/) (28/12/2026) |
+| **VetPraxis** | Operativo (SaaS comercial) | Clínicas que inician su digitalización y clínicas en crecimiento | Cotización personalizada según usuarios, módulos y país (sin tarifa fija pública). *Essential*: hasta 5 usuarios, 20 GB. *Pro*: hasta 10 usuarios, 40 GB. Facturación electrónica como complemento adicional | Español; PE, CO, CR, CL, DO y EC | [vetpraxis.app/precios](https://vetpraxis.app/precios/) (28/12/2026) |
+| **OkVet** | Operativo (SaaS freemium) | Consultorios independientes, clínicas y hospitales veterinarios | Plan *Básico* $ 0 (registros limitados, 50 agendamientos/mes, 50 correos/mes, 5 GB, 2 MB/archivo). Plan *Pro* $ 132.999 COP/mes ($ 1.470.999 COP/año) para todos los usuarios (+3.000 citas/mes, 3.000 correos/mes, 50 SMS, 50 WhatsApp, 300 docs. electrónicos/mes, almacenamiento ilimitado, 80 MB/archivo) | Español, inglés y portugués; Colombia y Latinoamérica | [okvet.co/okvet-planes](https://okvet.co/okvet-planes/) (28/12/2026) |
+| **QVET** | Operativo (SaaS comercial) | Clínicas veterinarias, grupos, hospitales y universidades | Contratación bajo cotización comercial (sin tarifa fija pública publicada en su sitio web) | Español y adaptaciones regionales; Europa y América | [qvet.net](https://qvet.net/) (28/12/2026) |
+| **OpenVPM** | Operativo (Open source) | Clínicas y equipos con capacidad técnica o que elijan su nube gestionada | Licencia AGPLv3 gratuita al autoalojarse (la clínica paga servidor, base de datos y mensajería). Opción *Cloud*: USD 0,99 el primer mes y luego USD 99/mes por sede, personal ilimitado | Inglés; alcance global | [github.com/evangauer/openvpm](https://github.com/evangauer/openvpm) y [openvpm.com](https://openvpm.com/) (28/12/2026) |
+| **OpenVPMS** | Operativo (Open source sin fines de lucro) | Clínicas veterinarias con soporte técnico propio o contratado | Su licencia exige mantener una suscripción paga vigente (*User Subscriber*) con OpenVPMS Ltd para utilizar cualquier componente del software en una clínica, no solo para recibir soporte | Inglés; alcance global | [openvpms.org/subscriptions](https://www.openvpms.org/subscriptions) (28/12/2026) |
+| **Registro manual y hojas de cálculo** | Sustituto indirecto | Clínicas que aún gestionan citas o fichas en papel/Excel | Sin pago de licencia; costo operativo por pérdida de tiempo, duplicados y extravío documentado en casos locales | Español; uso inmediato | Estudios de caso del Cap. I |
 
-Con el fin de contrastar las capacidades relevantes para una clínica veterinaria pequeña, la [Tabla 2.2](#tabla-2-2) compara las funcionalidades clave, las fortalezas y las debilidades de cada competidor frente a la propuesta de ACTPet.
+Para evitar criterios sesgados a favor de ACTPet, la [Tabla 2.2](#tabla-2-2) evalúa tanto las funciones clínicas y de inventario como las capacidades comerciales y operativas críticas para una clínica real (facturación electrónica ante la SUNAT, WhatsApp, portal para propietarios, soporte técnico y respaldo/migración). Dado que ACTPet aún está en desarrollo, sus capacidades dentro de alcance se marcan como **Planificado**.
 
 <a id="tabla-2-2"></a>
 
 **Tabla 2.2**
 
-*Comparación funcional, fortalezas y debilidades por competidor*
+*Comparación funcional equilibrada por criterios operativos y comerciales*
 
-| Solución | Agenda e historia clínica digital | Control de vacunas e inventario | Enfoque para clínicas pequeñas en español | Acceso gratuito sin bloqueo de funciones esenciales | Principales fortalezas | Principales debilidades |
+| Solución (Estado) | Agenda e historia clínica | Vacunas e inventario (alertas, lotes/vencimiento) | Facturación electrónica (SUNAT / local) | WhatsApp y portal para propietarios | Soporte técnico y capacitaciones | Respaldo y migración de datos |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ACTPet (Propuesta)** | Sí (agenda digital, historia estructurada, buscador menor a 30 s y panel de recepción) | Sí (dosis, próximas fechas, alertas de stock mínimo y vencimiento) | Sí (diseño simple para 3 roles internos) | Sí (software libre y gratuito en su alcance principal) | Centralización sin costo de licencia; interfaz clara en español; detección de fichas duplicadas y recordatorios internos incluidos | Sin portal para dueños en primera versión; sin módulos hospitalarios avanzados ni facturación electrónica nativa |
-| **VetPraxis** | Sí | Sí (incluye control por lotes y vencimientos) | Parcial (orientado a distintos tamaños de clínica) | No (requiere suscripción comercial) | Adaptación al mercado latinoamericano; herramientas comerciales, multisede y recordatorios por WhatsApp | Costo recurrente sujeto a cotización; funciones avanzadas elevan el plan requerido |
-| **OkVet** | Sí | Sí (incluye ventas y punto de venta) | Parcial (plan básico limitado para clínicas en crecimiento) | Parcial (plan gratuito con topes de registros y automatización) | Inicio sencillo en la nube; cobertura de consulta, hospitalización y venta en caja | Límites en la versión gratuita; facturación electrónica local dependiente del país y cotización variable |
-| **QVET** | Sí | Sí (stock avanzado para clínica y tienda) | No (orientado sobre todo a hospitales y cadenas) | No (licencia y planes bajo cotización) | Cobertura muy amplia (quirófano, urgencias, tienda, peluquería y reportes de negocio) | Complejidad excesiva y costo elevado para una clínica veterinaria pequeña |
-| **OpenVPM** | Sí (notas clínicas y citas) | Parcial (enfocado principalmente en operación clínica base) | No (interfaz y documentación en inglés) | Parcial (gratis solo si la clínica gestiona su propio servidor) | Código abierto moderno y flexible; API abierta para integraciones | Barrera de idioma; requiere conocimientos técnicos para instalar y mantener la instancia propia |
-| **OpenVPMS** | Sí | Sí | No (interfaz y documentación en inglés) | No (soporte y versiones oficiales ligadas a membresía paga) | Funcionalidad extensa y comunidad de larga trayectoria | Interfaz y mantenimiento técnicos; idioma inglés y dependencia de membresía para acompañamiento |
-| **Registro manual y hojas de cálculo** | No (cuadernillos y folios físicos) | No (cartillas separadas y conteo manual) | Sí (uso habitual del personal) | Sí (sin pago de software) | No requiere conexión, instalación ni capacitación en software | Historias extraviadas, ilegibles o duplicadas; búsqueda lenta; sin alertas automáticas de vacunas ni stock |
+| **ACTPet** *(Propuesta)* | Planificado (agenda, ficha única con alerta de duplicados, panel de recepción y buscador) | Planificado (dosis, próximas fechas, alertas de stock mínimo y vencimiento) | No (fuera de alcance v1; solo resumen exportable para carga manual en SEE-SOL) | No (sin WhatsApp API ni portal para propietarios en v1) | No (sin soporte comercial dedicado; solo guías en español) | Planificado (plantilla CSV de importación, respaldos documentados y exportación libre) |
+| **muvets** *(Operativo)* | Sí (historia clínica con PDF/imágenes, recetario y caja diaria) | Sí (recordatorios de vacunas y controles; inventario con descuento automático, compras y proveedores) | Sí (SUNAT incluida en plan S/ 190/mes: hasta 500 comprobantes/mes, QR y notas de crédito) | Parcial (recordatorios programados y envío por correo; sin app de propietarios declarada en su portada) | Sí (soporte incluido sin costo extra; presencia en capacitaciones CMVDL) | Sí (15 GB en la nube; migración no detallada en tarifa base) |
+| **VetPraxis** *(Operativo)* | Sí (clientes, mascotas, historias clínicas y POS) | Sí (inventario con manejo de lotes y fechas de vencimiento en *Essential* y *Pro*) | Sí (complemento con costo adicional disponible para SUNAT en Perú) | Sí en *Pro* (WhatsApp Business API —tarifas de Meta aparte— y app *VetClick*) | Sí (soporte vía WhatsApp, webinars grupales vía Meet y asesoría; prioritario en *Pro*) | Sí (20 GB en *Essential* y 40 GB en *Pro* en la nube) |
+| **OkVet** *(Operativo)* | Sí (historias clínicas y agenda; vista de línea de tiempo limitada en *Básico*) | Sí (ventas e inventario; Kardex/hospitalización en *Pro*) | Parcial (en *Pro* integra DIAN Colombia; no publica SUNAT para Perú en su página de planes) | Sí (App *OkPet* en *Básico*; 50 SMS y 50 WhatsApp/mes en *Pro*) | Sí (según plan comercial) | Sí (5 GB en *Básico* con 2 MB/archivo; ilimitado en *Pro* con 80 MB/archivo) |
+| **QVET** *(Operativo)* | Sí (gestión clínica, agenda y hospitalización) | Sí (stock de farmacia y control de caducidades) | Sí (facturación y tesorería adaptada por país) | Sí (canales de mensajería para avisos y fidelización) | Sí (equipo de soporte técnico dedicado) | Sí (migración asistida desde software previo) |
+| **OpenVPM** *(Operativo)* | Sí (citas, notas SOAP, búsqueda rápida e historias) | Sí (vacunas con recordatorios y certificados; inventario con alertas de reposición, lotes, vencimientos y descuento automático) | No (sin integración SUNAT) | Sí (portal para propietarios; mensajería SMS sujeta a configuración/piloto) | Comunidad y documentación en línea en inglés | Sí (autoalojado o nube gestionada; guía de migración `migrating-to-openvpm.md`) |
+| **OpenVPMS** *(Operativo)* | Sí (expedientes clínicos y agenda) | Sí (gestión de inventario) | No (sin integración SUNAT) | No especificado para Perú | Sí (ligado a suscripción paga vigente) | Sí (dependiente del entorno del suscriptor) |
+| **Registro manual y hojas de cálculo** *(Sustituto)* | No (cuadernillos y folios físicos) | No (cartillas físicas y conteo manual) | No (emisión manual aparte en Portal SOL o talonario) | No (contacto manual por teléfono o WhatsApp personal) | No aplica | Riesgo de pérdida física o archivos locales sin respaldo automático |
 
-Del contraste anterior se identifica una brecha concreta en el segmento de clínicas veterinarias pequeñas del Perú. Las plataformas SaaS comerciales de Latinoamérica (**VetPraxis**, **OkVet** y **QVET**) resuelven con solidez la gestión clínica y administrativa, pero introducen fricción de adopción mediante cotizaciones cerradas, suscripciones recurrentes, límites en sus versiones gratuitas o módulos hospitalarios y comerciales que exceden la operación diaria de un consultorio pequeño.
+El análisis equilibrado muestra tres conclusiones concretas. Primero, **muvets** y **VetPraxis (*Essential*)** compiten directamente en el segmento de clínicas veterinarias pequeñas del Perú, con ventajas reales frente a ACTPet en **facturación electrónica SUNAT**, soporte incluido, capacitaciones y (en VetPraxis *Pro*) automatización de WhatsApp Business API y aplicación para propietarios. En consecuencia, ACTPet no puede plantearse como sustituto total para clínicas que exijan emitir comprobantes electrónicos integrados desde el mostrador.
 
-Por su parte, las alternativas de código abierto (**OpenVPM** y **OpenVPMS**) eliminan en teoría el costo de licencia propietaria, pero mantienen su interfaz y documentación en inglés, exigen capacidad técnica para el autoalojamiento o vinculan el soporte y las versiones oficiales a una membresía paga. Esto resulta poco viable para establecimientos de uno a cinco trabajadores donde una misma persona suele alternar entre atención clínica, recepción y administración.
+Segundo, las demás alternativas presentan concesiones verificables: **OkVet** restringe su plan gratuito (*Básico*) a 50 agendamientos y 50 correos mensuales, y orienta la facturación electrónica de su plan *Pro* a la DIAN de Colombia; **QVET** atiende a clínicas, grupos, hospitales y universidades bajo cotización sin tarifa pública; **OpenVPM** es funcionalmente completo —incluyendo vacunas con recordatorios, inventario con alertas, lotes y vencimientos, portal para propietarios y guía de migración—, pero está en inglés y exige autoalojamiento técnico o USD 99/mes en su nube; y **OpenVPMS** también opera en inglés y exige una suscripción paga vigente para su uso en clínica.
 
-En consecuencia, el competidor real más extendido sigue siendo el **registro manual** combinado con hojas de cálculo. Aunque evita un desembolso inmediato, ocasiona pérdida de información, duplicidad de fichas, demoras en la búsqueda de antecedentes y ausencia de seguimiento preventivo. ACTPet se posiciona precisamente en ese vacío: ofrecer la estructura y disponibilidad de un PIMS moderno sin los costos de licencia, la complejidad innecesaria ni la barrera del idioma.
+Tercero, el espacio realista para ACTPet es **acotado y específico**: clínicas veterinarias pequeñas del Perú que, priorizando **no asumir una suscripción mensual por licencia** y **operar en español**, buscan ordenar exclusivamente su gestión clínica y operativa interna (agenda, pacientes, historias clínicas, vacunas e inventario básico) manteniendo control y portabilidad total de sus datos, mientras continúan facturando mediante el Portal SOL gratuito de la SUNAT u otro facturador externo.
+
+**Fuentes consultadas (28 de diciembre de 2026)**
+
+- muvets. (2026). *Software veterinario para clínicas en Perú: producto y precios*. <https://muvets.com/>
+- VetPraxis. (2026). *Planes de software veterinario y cotización*. <https://vetpraxis.app/precios/>
+- OkVet. (2026). *OkVet Planes: Básico y Pro*. <https://okvet.co/okvet-planes/>
+- QVET. (2026). *El software veterinario líder para la gestión de clínicas, grupos y hospitales veterinarios*. <https://qvet.net/>
+- evangauer. (2026). *OpenVPM (repositorio oficial en GitHub, licencia AGPLv3 y documentación de módulos)*. <https://github.com/evangauer/openvpm>
+- OpenVPM. (2026). *OpenVPM: Free to self-host, Cloud pricing*. <https://openvpm.com/>
+- OpenVPMS. (2026). *Subscriptions and licensing requirements*. <https://www.openvpms.org/subscriptions>
+- OpenVPMS. (2026). *Download*. <https://www.openvpms.org/download>
+- Estudios de caso locales citados en el Capítulo I: Castillo Ojeda (2017), Herrera Vásquez (2017), Gordillo Silva y Talavera Pacheco (2023), Farfán Saavedra y Aliaga Coronado (2024), Ramos More y Torres Juárez (2024) y Reyes Solís (2024).
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
-A partir de las brechas detectadas en el análisis competitivo, ACTDev define cinco estrategias orientadas a diferenciar a **ACTPet** frente a los SaaS comerciales, las alternativas open source en inglés y el uso de papel. Cada estrategia se traduce en tácticas concretas alineadas con el alcance del producto.
+Las funcionalidades del producto (agenda, historias clínicas o alertas) no constituyen por sí mismas estrategias competitivas. Por ello, ACTDev formula seis estrategias con **canales de captación, responsables, plazos y métricas verificables**, diferenciando explícitamente entre la validación académica del proyecto (ejecutada con datos ficticios) y la adopción real en clínicas.
 
-**1. Adopción sin barreras de costo ni idioma**
+**1. Transparencia de costos totales (TCO) y despliegue en español**
 
-Frente a **VetPraxis**, **OkVet**, **QVET**, **OpenVPM** y **OpenVPMS**, ACTPet prioriza la accesibilidad económica y lingüística para que una clínica pequeña pueda digitalizarse desde el primer día.
+Frente a **VetPraxis**, **OkVet (*Pro*)**, **OpenVPMS** y **OpenVPM**, ACTPet reconoce que **el código abierto ($ 0 en licencia) no equivale a costo cero operativo**. En el autoalojamiento existe la misma responsabilidad técnica que en OpenVPM; por ello la estrategia se centra en transparentar quién asume cada rubro y reducir la barrera de idioma.
 
-- Publicar la solución bajo licencia de código abierto y sin cobro por usuario, evitando bloqueos artificiales en las funciones esenciales.
-- Mantener la interfaz, los mensajes del sistema y la documentación completamente en español, adaptados a la terminología de clínicas veterinarias peruanas.
-- Documentar un despliegue sencillo en servicios de alojamiento gratuitos o de bajo costo, además de una guía clara de autoalojamiento para establecimientos que requieran mayor capacidad.
+- Desglosar públicamente el costo total: **licencia S/ 0** bajo código abierto; durante la demostración académica ACTDev usa capas gratuitas, mientras que en operación real la clínica asume el alojamiento si supera dichos límites, los respaldos automáticos programados y cualquier soporte técnico externo que decida contratar.
+- Publicar una guía paso a paso de despliegue, actualización y respaldo automático (`pg_dump` / servicios gestionados) íntegramente en español, evitando la barrera lingüística de OpenVPM y OpenVPMS.
+- *Canal de captación:* página de inicio en español con SEO local (Perú) y acceso a una demo pública sin tarjeta ni cotización comercial previa.
 
-**2. Simplicidad operativa centrada en el personal interno**
+**2. Coexistencia pragmática frente a muvets y la brecha de facturación SUNAT**
 
-Frente a plataformas amplias como **QVET**, **OkVet** y **VetPraxis**, ACTPet evita la sobrecarga funcional para reducir el tiempo de aprendizaje y el tiempo frente a la pantalla durante la consulta.
+Frente a **muvets** (S/ 190/mes con SUNAT incluida) y **VetPraxis** (complemento SUNAT), ACTPet no compite prometiendo facturación electrónica integrada en la primera versión. En su lugar, define una **alternativa temporal concreta** y un plazo explícito de evaluación.
 
-- Diseñar vistas y permisos diferenciados exclusivamente para los tres roles reales del negocio: médico veterinario, administrador y personal de recepción.
-- Postergar módulos no esenciales en la primera versión (como portal para dueños de mascotas o gestión hospitalaria compleja) para conservar una navegación directa.
-- Priorizar formularios breves y un buscador por nombre de mascota o dueño que permita ubicar una historia clínica en menos de 30 segundos.
+- Delimitar comercialmente a ACTPet v1 como herramienta de gestión clínica y operativa interna, recomendando con transparencia **muvets** o **VetPraxis** cuando la prioridad inmediata sea emitir boletas y facturas integradas desde el mismo punto de venta.
+- Incluir en la v1 (MVP) un **resumen de atención y cobro exportable (CSV/PDF con DNI/RUC, titular, servicios y monto)** diseñado para agilizar la emisión manual en el **Portal SOL gratuito de la SUNAT (SEE-SOL)** o en el facturador externo que ya utilice la clínica.
+- Evaluar en **Fase 2 (meses 4 a 6 posteriores al MVP)** la integración opcional mediante API con un Proveedor de Servicios Electrónicos (PSE/OSE) peruano, condicionada a validar demanda real que cubra su mantenimiento normativo.
 
-**3. Transición directa desde el papel hacia el registro único**
+**3. Adopción guiada y transición gradual desde papel y hojas de cálculo**
 
-Frente al **registro manual y las hojas de cálculo**, ACTPet plantea una sustitución equivalente de cada soporte físico para disminuir la resistencia al cambio.
+Frente al **registro manual** y a la migración asistida de **QVET** u **OpenVPM**, ACTDev reconoce que **pasar del papel a un sistema sí altera temporalmente la rutina diaria** y requiere un proceso realista de importación y capacitación.
 
-- Reemplazar el cuadernillo de citas por una agenda digital (programación, reprogramación y cancelación) integrada con un panel de recepción por estado de atención (en espera, en atención y atendido).
-- Sustituir los folios en gavetas por un registro único que vincule a cada mascota con su dueño, incorporando advertencias ante posibles fichas duplicadas y una historia clínica ordenada cronológicamente.
-- Reemplazar la cartilla física como única fuente de control mediante un registro de dosis aplicadas, próximas fechas de vacunación y una lista diaria de contactos para seguimiento por parte de recepción.
+- Proveer una **plantilla descargable en Excel/CSV en español** (dueño, teléfono/DNI, mascota, especie, raza y última vacuna) con validación de formato y detección previa de duplicados antes de importar.
+- Recomendar una **migración gradual en paralelo durante 2 semanas**: registrar citas del día y pacientes nuevos en ACTPet desde el arranque, digitalizando los historiales antiguos únicamente cuando el paciente regrese a consulta.
+- Incluir **3 guías visuales y videos cortos (menores a 10 minutos) por rol** (recepción, veterinario y administrador) junto con un entorno de prueba (*sandbox*) precargado con datos ficticios.
 
-**4. Continuidad clínica y control preventivo de insumos incluidos desde el inicio**
+**4. Usabilidad medible para personal interno y mitigación de la falta de portal para dueños**
 
-Frente a las versiones gratuitas con límites de automatización y al control empírico del papel, ACTPet incluye desde su base operativa las herramientas de seguimiento que protegen la atención del paciente y la continuidad del servicio.
+Frente a **QVET**, **OkVet** y **VetPraxis**, la rapidez de uso y la curva de aprendizaje no se presentan como hechos comprobados, sino como **hipótesis que deben medirse** en pruebas de usabilidad. Asimismo, se reconoce que **omitir el portal para propietarios en v1 es una desventaja** frente a OkPet, VetClick y el portal de OpenVPM.
 
-- Generar recordatorios internos para el personal sobre citas y vacunas próximas, sin exigir planes pagos ni revisión manual de fichas.
-- Incluir un módulo de inventario de vacunas, medicamentos e insumos con alertas automáticas de stock mínimo y fechas próximas de vencimiento.
-- Permitir que el administrador supervise la actividad diaria y las existencias desde una vista conjunta sin consolidar registros separados.
+- Ejecutar pruebas de usabilidad cronometradas con 500 fichas ficticias para verificar el tiempo mediano de búsqueda (meta objetivo: ≤ 30 s) y la tasa de tareas básicas completadas sin ayuda en la primera sesión.
+- Mitigar la ausencia de portal en v1 permitiendo exportar e imprimir (o compartir por WhatsApp) un **resumen clínico y cartilla de vacunas en PDF**, dejando el portal web de solo lectura planificado para **Fase 2**.
 
-**5. Transparencia técnica y extensibilidad comunitaria**
+**5. Paridad operativa en seguimiento e inventario sin topes de citas ni tarifas por mensaje**
 
-Frente a los sistemas propietarios cerrados, ACTPet aprovecha su naturaleza abierta para evitar la dependencia de un único proveedor y facilitar su evolución futura.
+Los recordatorios y el inventario **no son un diferenciador exclusivo** (están presentes en muvets, VetPraxis, OkVet, QVET y OpenVPM, y VetPraxis *Pro* automatiza envíos por WhatsApp Business API). La estrategia de ACTPet apunta a ofrecer estas funciones sin los límites de **OkVet *Básico*** (50 agendamientos/mes) ni el costo variable por mensaje de una API comercial.
 
-- Mantener el código fuente y la documentación técnica públicos en GitHub con guías de arquitectura, estilo y configuración reproducibles.
-- Estructurar la solución en capas y contextos delimitados usando tecnologías estándar (Vue 3 con PrimeVue, ASP.NET Core con C#, Entity Framework Core y PostgreSQL).
-- Preparar la integración progresiva de extensiones futuras (como facturación electrónica local o canales externos de mensajería) sin alterar el núcleo de la gestión clínica.
+- Incluir la gestión básica de inventario (stock mínimo y fechas de vencimiento) y la lista diaria de seguimiento de citas y vacunas sin topes artificiales de citas mensuales.
+- Incorporar un botón de **envío rápido mediante enlaces `wa.me` con mensaje prellenado**, permitiendo que recepción envíe confirmaciones y recordatorios desde el WhatsApp habitual de la clínica sin pagar suscripción de API.
 
-La [Tabla 2.3](#tabla-2-3) sintetiza la relación entre cada estrategia, los competidores a los que responde, sus tácticas clave y la diferenciación esperada.
+**6. Soberanía y portabilidad total de datos para la clínica**
+
+Para el dueño o administrador de una clínica pequeña, los nombres de frameworks o repositorios no aportan valor directo. La propuesta abierta se traduce en **propiedad, respaldo y salida libre de datos**.
+
+- Garantizar en la interfaz administrativa la descarga en un clic de **respaldos completos y exportaciones abiertas (CSV/JSON/PDF)** de dueños, mascotas, historias clínicas e inventario, sin bloqueos ni penalidades.
+- Posicionar esa portabilidad como una garantía de confianza: si la clínica crece y luego decide migrar a **muvets**, **VetPraxis** o **QVET**, conserva íntegramente su historial sin depender del equipo desarrollador.
+
+La [Tabla 2.3](#tabla-2-3) consolida cada estrategia con su competidor objetivo, canal de entrega o captación, responsable, plazo y métrica de validación.
 
 <a id="tabla-2-3"></a>
 
 **Tabla 2.3**
 
-*Resumen de estrategias, tácticas y diferenciación frente a competidores*
+*Plan estratégico frente a competidores: canales, responsables, plazos y métricas*
 
-| Estrategia | Competidores objetivo | Tácticas clave | Diferenciación esperada |
-| :--- | :--- | :--- | :--- |
-| **1. Adopción sin barreras de costo ni idioma** | VetPraxis, OkVet, QVET, OpenVPM, OpenVPMS | Código abierto sin pago por usuario; interfaz y guías en español; despliegue accesible y guía de autoalojamiento | Eliminación de costos de licencia y de la barrera del idioma para clínicas pequeñas del Perú |
-| **2. Simplicidad operativa para el personal interno** | QVET, OkVet, VetPraxis | Flujos acotados a 3 roles (veterinario, administrador y recepción); sin portal para dueños en v1; buscador menor a 30 s | Menor curva de aprendizaje y mayor agilidad durante la consulta que los PIMS corporativos |
-| **3. Transición directa desde el papel** | Registro manual y hojas de cálculo | Agenda digital con panel de recepción; registro único dueño-mascota con alerta de duplicados; historia clínica y control de vacunas integrados | Reducción de pérdidas, duplicados y tiempos muertos sin alterar la dinámica cotidiana de la clínica |
-| **4. Continuidad clínica y control de insumos** | OkVet (plan gratuito limitado), registro manual | Recordatorios internos de citas y vacunas; inventario con alertas de stock mínimo y vencimiento incluidos | Mayor orden preventivo y mejor disponibilidad de insumos sin depender de planes pagos |
-| **5. Transparencia y extensibilidad técnica** | VetPraxis, OkVet, QVET | Repositorio abierto en GitHub; arquitectura modular con Vue 3, ASP.NET Core y PostgreSQL | Independencia de proveedor y capacidad de adaptación a futuras necesidades locales |
+| Estrategia | Competidor objetivo | Canal de captación / entrega | Responsable y plazo | Métrica de validación |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. TCO transparente y despliegue en español** | VetPraxis, OkVet *Pro*, OpenVPMS, OpenVPM | Landing page SEO en español y demo pública sin tarjeta | Infraestructura y Docs (Sprints 1–3; guía de producción al cierre) | Instancia limpia desplegada en ≤ 30 min siguiendo la guía; costo de licencia = S/ 0 |
+| **2. Coexistencia con SEE-SOL (SUNAT)** | muvets, VetPraxis | Documentación comercial transparente y módulo de exportación | Backend y Product Owner (MVP en Sprints 2–3; evaluación PSE/OSE en meses 4–6 post-MVP) | 100 % de atenciones de prueba generan resumen CSV/PDF válido para carga manual en SEE-SOL en < 1 min |
+| **3. Adopción guiada y migración CSV** | Registro manual/Excel, QVET, OpenVPM | Sección de recursos en landing page y comunidades veterinarias de Lima/Perú | Frontend y UX/Docs (Sprints 2–4) | ≥ 90 % de filas válidas importadas de un CSV de prueba de 200 registros con detección de duplicados |
+| **4. Usabilidad medible y mitigación sin portal** | QVET, OkVet, VetPraxis, OpenVPM | Pruebas guiadas con sandbox y exportación PDF | UX y QA (Sprint 4; portal de solo lectura en Fase 2) | Búsqueda mediana ≤ 30 s en 500 fichas ficticias y ≥ 85 % de tareas básicas sin asistencia |
+| **5. Seguimiento e inventario sin topes ni API paga** | OkVet *Básico*, VetPraxis *Pro* | Flujo diario en panel de recepción con enlaces `wa.me` | Frontend y Backend (Sprints 2–3) | 100 % de citas/vacunas próximas y productos bajo stock mínimo visibles sin límite mensual de citas |
+| **6. Soberanía y portabilidad de datos** | Plataformas cerradas (muvets, VetPraxis, OkVet, QVET) | Mensaje de confianza en landing page y panel de administración | Backend y Product (Sprints 3–4) | Exportación íntegra de una clínica de prueba (100 % de registros) ejecutable en < 2 min |
+
+#### Contingencias ante posibles reacciones de los competidores
+
+El entorno competitivo es dinámico y los proveedores existentes pueden modificar sus precios, límites o idioma. La [Tabla 2.4](#tabla-2-4) describe las reacciones más probables y la respuesta planificada de ACTDev.
+
+<a id="tabla-2-4"></a>
+
+**Tabla 2.4**
+
+*Contingencias ante posibles reacciones de los competidores*
+
+| Posible reacción del competidor | Impacto en ACTPet | Respuesta planificada de ACTDev |
+| :--- | :--- | :--- |
+| **OkVet amplía los límites de su plan *Básico* gratuito** (más de 50 citas o correos al mes) | Reduce la ventaja de ACTPet por no imponer topes mensuales en su alcance básico | Reforzar el posicionamiento en licencia abierta sin riesgo de cambio unilateral de tarifa, portabilidad total de datos y flujo de recepción adaptado al Perú con enlaces `wa.me` |
+| **OpenVPM incorpora interfaz y documentación en español** | Elimina la barrera de idioma que hoy separa a OpenVPM de clínicas peruanas pequeñas | Diferenciarse por menor complejidad de puesta en marcha para clínicas sin soporte técnico, plantillas CSV locales, guía de uso con SEE-SOL y flujos acotados a tres roles internos |
+| **muvets o VetPraxis lanzan un plan gratuito o reducen tarifas en el Perú** | Disminuye el atractivo del ahorro de suscripción, sobre todo si incluyen SUNAT | Mantener el nicho enfocado en clínicas que priorizan independencia de proveedor y propiedad total de sus datos, y asegurar exportación limpia para permitir coexistencia o migración sin pérdida de historial |
 
 ## 2.3.5. Big Picture EventStorming
 
