@@ -108,6 +108,80 @@ La [Tabla 2.3](#tabla-2-3) sintetiza la relación entre cada estrategia, los com
 
 ## 2.3.5. Big Picture EventStorming
 
+Este Big Picture EventStorming presenta una propuesta del recorrido de atención de ACTPet, desde la solicitud de una cita hasta el seguimiento del paciente. Se deriva de la documentación integrada del proyecto; no representa una sesión realizada con especialistas ni un proceso observado en una clínica piloto. Los nombres de eventos y su secuencia son decisiones de modelado pendientes de revisión por los líderes del capítulo.
+
+**Base documental y alcance**
+
+| Referencia | Aporte disponible | Uso en el modelo |
+| --- | --- | --- |
+| D1. [Antecedentes y problemática, sección 1.2.1](https://github.com/ACTDev-Pe/ACTPet-Documentation/blob/a33807d6a730cad2e7767570d1c9ba186e86ac81/docs/chapter-1.md#121-antecedentes-y-problemática) | Describe citas por teléfono o en persona, registro manual, búsqueda de historias y control de vacunas, a partir de estudios secundarios | Recorrido de cita, identificación, atención y seguimiento; problemas de pérdida y duplicación |
+| D2. [Lean UX Assumptions, sección 1.2.2.2](https://github.com/ACTDev-Pe/ACTPet-Documentation/blob/a33807d6a730cad2e7767570d1c9ba186e86ac81/docs/chapter-1.md#1222-lean-ux-assumptions) | F1–F5: agenda, registro único, historia, búsqueda y vacunas; F7–F10: recordatorios, inventario, llegada y contactos | Funciones propuestas y recorridos alternativos; conservan su condición de supuestos |
+| D3. [Segmentos objetivo, sección 1.3](https://github.com/ACTDev-Pe/ACTPet-Documentation/blob/a33807d6a730cad2e7767570d1c9ba186e86ac81/docs/chapter-1.md#13-segmentos-objetivo) | Describe las responsabilidades del veterinario, administrador y personal de recepción; declara el uso de fuentes secundarias sin entrevistas propias | Identificación de participantes y responsabilidades operativas |
+| D4. [Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores) | Propone agenda, registro único, seguimiento interno y control de insumos; excluye el portal para dueños en la primera versión | Delimitación del producto; no constituye evidencia de validación con usuarios |
+
+El dueño de la mascota participa fuera de ACTPet al solicitar la cita y proporcionar información. El paciente es la mascota atendida. Ninguno tiene acceso al sistema. La función de recepción se incluye porque aparece en D2 y D3, pero su implementación como perfil independiente requiere resolver H1; puede desempeñarla el administrador o el veterinario. No se incorporan facturación, pagos, hospitalización ni integraciones externas.
+
+**Lectura del tablero**
+
+Los eventos de dominio se nombran en pasado y representan hechos del negocio. Los comandos expresan acciones del personal; las políticas describen reacciones propuestas. Las consultas, como buscar una historia, aportan información a una acción y no se convierten por sí solas en eventos de dominio. Los puntos H1–H5 son dudas abiertas, no reglas ya acordadas.
+
+```mermaid
+flowchart LR
+    A["Dueño solicita atención por teléfono o en persona"] --> B["Personal: programar cita"]
+    B --> C["Cita programada"]
+    C --> D["Personal: registrar llegada"]
+    D --> E["Llegada del paciente registrada"]
+    E --> F["Personal: localizar registro; registrar paciente y dueño si son nuevos"]
+    F --> G["Veterinario: consultar antecedentes y registrar atención"]
+    G --> H["Atención registrada en la historia clínica"]
+    H --> I{"¿Se aplicó una vacuna?"}
+    I -->|Sí| J["Veterinario: registrar dosis aplicada"]
+    J --> K["Vacuna aplicada registrada"]
+    I -->|No| L["Seguimiento cuando corresponda"]
+    K --> L
+    L --> M["Sistema: generar recordatorio interno al llegar la fecha prevista"]
+    M --> N["Recordatorio generado"]
+    N --> O["Personal: contactar al dueño por los canales habituales"]
+    classDef event fill:#ffe0b2,stroke:#a65b00,color:#1f1f1f;
+    class C,E,H,K,N event;
+```
+
+La rama de vacunación solo ocurre cuando esa prestación corresponde. El seguimiento depende de que exista una cita o fecha de vacunación próxima; no se presupone que toda atención lo genere. El diagrama reúne las funciones descritas en D1–D3 como una secuencia propuesta, sin afirmar que los estudios observaron exactamente este flujo.
+
+**Eventos, responsables y trazabilidad**
+
+| Recorrido | Actor o disparador | Comando y evento resultante propuestos | Sustento y límite |
+| --- | --- | --- | --- |
+| Agenda | Personal que atiende la recepción | Programar cita → **Cita programada**; reprogramar cita → **Cita reprogramada**; cancelar cita → **Cita cancelada** | D1 y D2 F1. Los motivos, permisos y restricciones de horario quedan por acordar |
+| Identificación | Personal que atiende la recepción | Registrar paciente y vincularlo con su dueño → **Paciente registrado y vinculado a su dueño** | D2 F2. Para pacientes existentes se consulta su registro; una coincidencia dudosa se trata en H2 |
+| Llegada | Personal que atiende la recepción | Registrar llegada → **Llegada del paciente registrada** | D2 F9. Se conserva la distinción entre cita agendada y presencia del paciente |
+| Atención | Médico veterinario | Registrar atención → **Atención registrada en la historia clínica** | D2 F3 y D3. Consultar antecedentes es una lectura previa, no un evento de atención realizada |
+| Vacunación | Médico veterinario | Registrar dosis aplicada → **Vacuna aplicada registrada** | D2 F5 y D3. No se deducen calendarios ni reglas clínicas de revacunación |
+| Seguimiento | Llegada de una fecha prevista | Generar recordatorio interno → **Recordatorio generado** | D2 F7. El aviso se dirige al personal; no implica un envío automático al dueño |
+| Contactos | Personal que atiende la recepción | Registrar confirmación, reprogramación o cancelación comunicada por el dueño → evento de agenda correspondiente | D2 F10. Canales y permisos pendientes de revisión; no se añade un portal externo |
+| Inventario, recorrido paralelo | Administrador y revisión de existencias | Registrar existencias → **Existencias registradas**; evaluar nivel mínimo o vencimiento → **Alerta de inventario generada**, si corresponde | D2 F8 y D4. El vínculo entre atención y descuento de insumos se mantiene abierto en H3 |
+
+**Políticas propuestas y problemas visibles**
+
+- Al registrarse una llegada, el paciente puede mostrarse en espera para que el veterinario conozca quién sigue, conforme a D2 F9. La transición a «en atención» o «atendido» requiere acordar sus disparadores y permisos.
+- Ante una posible coincidencia de paciente, el sistema advierte al personal, conforme a D2 F2 y las Business Outcome Assumptions. No se propone fusionar historias ni rechazar registros automáticamente.
+- Al llegar una fecha de cita o vacuna prevista, se genera un recordatorio interno, conforme a D2 F7. El personal realiza el contacto por los canales habituales.
+- Cuando las existencias llegan al mínimo o se aproxima un vencimiento, se propone avisar al administrador, conforme a D2 F8. Los umbrales concretos requieren definición.
+
+Los problemas que motivan el recorrido son la búsqueda lenta de historias, las fichas duplicadas o extraviadas, la agenda difícil de corregir y el seguimiento disperso descritos en D1. El modelo no atribuye resultados medidos a ACTPet ni presenta las metas del proyecto como logros alcanzados.
+
+**Hotspots y revisión pendiente**
+
+| Punto | Pregunta que debe resolver el equipo | Efecto sobre el modelo |
+| --- | --- | --- |
+| H1. Perfiles internos | La descripción inicial contempla veterinarios y administradores, mientras D2 y D3 incorporan recepción. ¿Será un perfil independiente o una función asumida por los dos perfiles iniciales? | Mantener la función operativa sin dar por aprobada una ampliación de los perfiles de acceso |
+| H2. Identificación | ¿Qué datos permiten advertir una posible ficha duplicada y quién resuelve la coincidencia? | Evitar inventar un identificador único, una fusión automática o una regla de rechazo |
+| H3. Atención e inventario | ¿Qué acción registra el consumo de una dosis o insumo y quién ajusta las existencias? | No asumir un descuento automático por registrar una atención o vacuna |
+| H4. Agenda y seguimiento | ¿Cómo se tratan las llegadas sin cita, inasistencias, conflictos de horario y cambios de fechas? ¿Con cuánta anticipación se avisa? | Dejar excepciones y plazos sin reglas inventadas |
+| H5. Sustento esperado | ¿Los líderes consideran suficiente la trazabilidad a las fuentes secundarias integradas o requieren otra evidencia para atender la observación del issue #9? | Mantener el modelo como propuesta documental hasta que se revise su sustento |
+
+Las User Stories, el Impact Mapping y el Product Backlog todavía no contienen requisitos integrados en esta versión de chapter-2. Por ello no se asignan identificadores de historias ni se declara su cobertura. Esta entrega se limita a Big Picture EventStorming; el descubrimiento de contextos y los modelos estratégicos y tácticos se desarrollarán en sus tareas respectivas.
+
 ## 2.3.6. Ubiquitous Language
 
 ## 2.4. Requirements specification
