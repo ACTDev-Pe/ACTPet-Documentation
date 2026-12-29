@@ -153,6 +153,33 @@ Las etiquetas se han estandarizado para mantener un lenguaje ubicuo (Ubiquitous 
 
 #### 3.1.2.4. Searching Systems
 
+El sistema de búsqueda de ACTPet permite al personal de la clínica ubicar la ficha de un paciente y consultar la información de cada módulo. Los resultados corresponden únicamente a la clínica del usuario y respetan los permisos de su rol.
+
+**Aplicación Web**
+
+* **Búsqueda de pacientes:** El módulo Pacientes dispone de un campo de búsqueda que acepta el nombre completo o parcial de la mascota o del dueño.
+* **Presentación de resultados:** Cada coincidencia muestra el nombre de la mascota y el de su dueño, lo que permite distinguir pacientes con el mismo nombre. Al seleccionarla, se abre la ficha del paciente.
+* **Búsqueda sin resultados:** El sistema muestra el mensaje "No se encontraron pacientes con ese nombre" y, al personal autorizado, la opción de registrar uno nuevo.
+* **Prevención de duplicados:** Al registrar un paciente con el mismo nombre y dueño que otro existente, el sistema advierte la coincidencia y muestra la ficha registrada.
+
+La [Tabla 3.2](#tabla-3-2) resume los criterios de consulta y filtrado por módulo.
+
+<a id="tabla-3-2"></a>
+
+**Tabla 3.2**
+
+*Criterios de búsqueda y filtrado por módulo*
+
+| Módulo | Criterio o filtro | Resultado y orden | Historia |
+| :--- | :--- | :--- | :--- |
+| **Pacientes** | Nombre de la mascota o del dueño | Mascota y dueño | US06 |
+| **Agenda** | Fecha y veterinario | Citas ordenadas por hora | US10 |
+| **Historia Clínica** | Paciente seleccionado | Atenciones, de la más reciente a la más antigua | US12 |
+| **Vacunas** | Paciente; dosis aplicadas, próximas o vencidas | Dosis y fechas | US15 |
+| **Recepción** | Estado: En espera, En atención o Atendido | Pacientes en espera por orden de llegada | US19, US20 |
+| **Lista de Contactos** | Motivo: cita o vacuna | Dueño, contacto y motivo | US21 |
+| **Inventario** | Nombre del producto; stock mínimo o vencimiento próximo | Producto y cantidad disponible | US17, US18 |
+
 #### 3.1.2.5. Navigation Systems
 
 ### 3.1.3. Landing Page UI Design
