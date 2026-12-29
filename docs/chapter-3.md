@@ -137,6 +137,20 @@ Las etiquetas se han estandarizado para mantener un lenguaje ubicuo (Ubiquitous 
 
 #### 3.1.2.3. SEO Tags and Meta Tags
 
+**Landing Page**
+
+* **Title:** ACTPet: Software de Gestión para Clínicas Veterinarias.
+* **Description:** Software open source y gratuito para clínicas veterinarias. Organiza citas, historias clínicas, vacunas e inventario en español.
+* **Keywords:** software veterinario, gestión de clínicas veterinarias, historia clínica veterinaria, agenda veterinaria, open source, ACTPet.
+* **Author:** ACTDev
+
+**Aplicación Web**
+
+* **Title:** ACTPet: Panel de Gestión Veterinaria.
+* **Description:** Gestiona la agenda, los pacientes, las historias clínicas y el inventario de tu clínica veterinaria.
+* **Keywords:** ACTPet, panel veterinario, agenda de citas, historia clínica.
+* **Author:** ACTDev
+
 #### 3.1.2.4. Searching Systems
 
 #### 3.1.2.5. Navigation Systems
