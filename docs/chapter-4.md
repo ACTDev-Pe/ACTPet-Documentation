@@ -176,4 +176,58 @@ Los mensajes de commit siguen Conventional Commits con la estructura `<type>[opt
 
 ### 4.1.3. Source Code Style Guide & Conventions
 
+Para mantener la legibilidad, coherencia y facilidad de mantenimiento en los repositorios del proyecto, el equipo de ACTDev adopta guías de estilo oficiales para cada tecnología definida en la sección `4.1.1`. Como política transversal de idioma, todos los identificadores de código fuente (clases, interfaces, métodos, variables, componentes Vue, rutas REST, tablas y columnas SQL, pruebas unitarias y mensajes de commit) se redactan en **inglés**, mientras que los textos visibles para el usuario (etiquetas y mensajes de validación), la documentación del proyecto y los escenarios de aceptación Gherkin se redactan en **español**. Las convenciones de ramas GitFlow, Conventional Commits y Semantic Versioning se rigen por lo establecido en la sección `4.1.2`.
+
+La [Tabla 4.4](#tabla-4-4) identifica la guía de estilo oficial adoptada por tecnología y diferencia las verificaciones automatizadas ya activas en el repositorio de documentación de aquellas planificadas para cuando se inicialicen los repositorios de código fuente.
+
+<a id="tabla-4-4"></a>
+
+**Tabla 4.4**
+
+*Guías de estilo oficiales adoptadas por tecnología en ACTPet*
+
+| Tecnología / Artefacto | Aplicación en ACTPet | Guía oficial de referencia | Estado de verificación automatizada |
+| :--- | :--- | :--- | :--- |
+| **C# / ASP.NET Core / EF Core** | Web Services RESTful y pruebas en xUnit | Microsoft C# Coding Conventions y .NET Naming Guidelines | Planificado al inicializar el repositorio de Web Services (`.editorconfig`, analizadores de .NET y `dotnet format` en CI) |
+| **Vue 3 y JavaScript** | Aplicación web frontend (PrimeVue, Vite y Vitest) | Official Vue.js Style Guide y Google JavaScript Style Guide | Planificado al inicializar el repositorio Frontend (ESLint y Prettier en CI) |
+| **HTML5 y CSS3** | Landing page y estilos web | Google HTML/CSS Style Guide | Planificado al inicializar el repositorio de Landing Page (formateador del editor y revisión en Pull Request) |
+| **PostgreSQL / SQL** | Esquema relacional y migraciones en Supabase | PostgreSQL Lexical Structure (identificadores no entrecomillados en minúsculas) | Planificado mediante convenciones de mapeo en Entity Framework Core y revisión de migraciones |
+| **Gherkin** | Escenarios de aceptación en `2.4.1` | Cucumber Gherkin Reference | Revisión manual por pares en Pull Requests |
+| **Markdown** | Documentación técnica del proyecto | Configuración `.markdownlint-cli2.yaml` del repositorio | Activo en CI (`markdownlint-cli2` y `lychee` para enlaces internos) |
+
+Con el objetivo de unificar el estilo entre todos los integrantes, la [Tabla 4.5](#tabla-4-5) especifica las convenciones concretas de nomenclatura y formato por ámbito.
+
+<a id="tabla-4-5"></a>
+
+**Tabla 4.5**
+
+*Convenciones de nomenclatura y formato por capa y lenguaje*
+
+| Ámbito | Convención de nomenclatura | Formato y sangría | Ejemplo en ACTPet |
+| :--- | :--- | :--- | :--- |
+| **C# — Clases, registros, propiedades, métodos e interfaces** | `PascalCase`; prefijo `I` para interfaces; sufijo `Async` en métodos asíncronos | 4 espacios; llaves estilo Allman (apertura en nueva línea) | `IPatientRepository`, `RegisterAttentionAsync()` |
+| **C# — Variables locales, parámetros y campos privados** | `camelCase` en variables locales y parámetros; `_camelCase` en campos privados de instancia; evitar abreviaturas ambiguas | 4 espacios; una instrucción por línea | `petId`, `_appointmentRepository` |
+| **Vue 3 — Componentes SFC y composables** | Componentes multipalabra en `PascalCase` para evitar colisiones con etiquetas HTML; composables con prefijo `use` | 2 espacios; bloques `<script setup>`, `<template>` y `<style scoped>` | `PatientHistoryCard.vue`, `useAppointments.js` |
+| **JavaScript, HTML5 y CSS3** | `camelCase` en variables y funciones JS; `UPPER_SNAKE_CASE` en constantes; `kebab-case` en minúsculas para clases CSS, archivos estáticos y atributos HTML | 2 espacios; comillas dobles en atributos HTML; punto y coma consistente en JS | `appointment-card`, `MAX_SEARCH_RESULTS` |
+| **API REST (ASP.NET Core y OpenAPI)** | Rutas en inglés, minúsculas, `kebab-case`, recursos en plural y versionadas; propiedades JSON en `camelCase` y verbos HTTP estándar (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) | Especificación OpenAPI generada con Swashbuckle | `GET /api/v1/medical-records/{id}` |
+| **PostgreSQL (tablas, columnas y claves)** | Identificadores en inglés, minúsculas y `snake_case`; tablas en plural, columnas en singular y llaves foráneas con formato `<entidad>_id` | Sin comillas dobles en nombres para evitar sensibilidad a mayúsculas | `medical_records`, `pet_id` |
+| **Pruebas automatizadas y Gherkin** | Pruebas unitarias en xUnit con patrón `Method_Condition_ExpectedResult`; pruebas en Vitest con sufijo `*.spec.js`; escenarios Gherkin en español (`Dado`, `Cuando`, `Entonces`) | Un escenario o caso independiente por comportamiento verificado | `RegisterPatient_DuplicateOwner_ReturnsConflict` |
+
+**Reglas transversales de calidad y revisión**
+
+- Mantener archivos, clases y funciones enfocados en una sola responsabilidad; evitar código comentado sin uso y prohibir credenciales o claves en el código fuente (uso obligatorio de variables de entorno).
+- En los Web Services en C#, organizar el código por contexto delimitado y capas (`Domain`, `Application`, `Infrastructure` e `Interfaces`), alineado con el diseño táctico del Capítulo II.
+- Integrar todo cambio mediante Pull Request cumpliendo los checks de CI aplicables al repositorio (formato, enlaces internos, Conventional Commits y revisión por pares según la rama destino).
+
+**Fuentes consultadas (29 de diciembre de 2026)**
+
+- Microsoft. (2026). *C# coding conventions*. <https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions>
+- Microsoft. (2026). *Naming guidelines (.NET)*. <https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines>
+- Vue.js. (2026). *Vue.js style guide*. <https://vuejs.org/style-guide/>
+- Google. (2026). *Google HTML/CSS style guide*. <https://google.github.io/styleguide/htmlcssguide.html>
+- Google. (2026). *Google JavaScript style guide*. <https://google.github.io/styleguide/jsguide.html>
+- PostgreSQL Global Development Group. (2026). *SQL syntax: lexical structure (identifiers and key words)*. <https://www.postgresql.org/docs/current/sql-syntax-lexical.html>
+- Cucumber. (2026). *Gherkin reference*. <https://cucumber.io/docs/gherkin/reference/>
+- Repositorio ACTPet-Documentation. (2026). *Configuración de reglas Markdown (`.markdownlint-cli2.yaml`)*.
+
 ### 4.1.4. Software Deployment Configuration
