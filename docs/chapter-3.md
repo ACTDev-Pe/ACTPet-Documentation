@@ -182,6 +182,62 @@ La [Tabla 3.2](#tabla-3-2) resume los criterios de consulta y filtrado por módu
 
 #### 3.1.2.5. Navigation Systems
 
+El sistema de navegación de ACTPet permite al usuario saber dónde está, adónde puede ir y cómo volver. La landing page y la aplicación web lo resuelven de forma distinta: la primera se recorre en una sola página y la segunda se organiza en módulos según el rol.
+
+**Landing Page**
+
+La [Tabla 3.3](#tabla-3-3) presenta los elementos de navegación de la landing page.
+
+<a id="tabla-3-3"></a>
+
+**Tabla 3.3**
+
+*Sistemas de navegación de la landing page*
+
+| Elemento | Cómo funciona | Historia o criterio |
+| :--- | :--- | :--- |
+| **Barra superior fija** | Muestra el logotipo, los enlaces Inicio y Funcionalidades, y el botón Iniciar Sesión. Permanece visible durante el recorrido. | US23, US24 |
+| **Sección activa** | Resalta el enlace de la sección que el visitante está leyendo. | Criterio del equipo |
+| **Llamada a la acción** | El botón Comenzar lleva al registro de la clínica. | US24 (escenario 1) |
+| **Menú plegado** | En pantallas pequeñas, los enlaces se agrupan en un botón de menú. | US23 (escenario 2) |
+| **Pie de página** | Repite los enlaces a las secciones e incluye el acceso al repositorio público y a su guía de instalación. | US24 (escenario 2) |
+
+**Aplicación Web**
+
+La [Tabla 3.4](#tabla-3-4) presenta los tipos de navegación de la aplicación web.
+
+<a id="tabla-3-4"></a>
+
+**Tabla 3.4**
+
+*Sistemas de navegación de la aplicación web*
+
+| Tipo de navegación | Cómo se resuelve | Historia |
+| :--- | :--- | :--- |
+| **Global** | Menú lateral con los módulos permitidos para el rol. El módulo actual se resalta y, en pantallas pequeñas, el menú se pliega detrás de un botón. | US02, US03 |
+| **Local** | Pestañas dentro de la ficha del paciente: Datos, Historia Clínica y Vacunas. Cada usuario ve solo las que su rol permite. | US07, US12, US15 |
+| **Contextual** | Enlaces a la siguiente acción: de una cita a la ficha del paciente, de un recordatorio a los datos del dueño y de un aviso de inventario al producto. | US10, US16, US18 |
+| **Por pasos** | El registro del dueño y su mascota avanza en orden y puede cancelarse sin guardar. Si hay un posible duplicado, ofrece abrir la ficha existente. | US04, US05 |
+| **Complementaria** | Búsqueda en el módulo Pacientes, botón Nueva Cita en la Agenda y menú de usuario para cerrar sesión. | US06, US08 |
+
+La [Tabla 3.5](#tabla-3-5) muestra los módulos del menú lateral y la pantalla inicial de cada rol.
+
+<a id="tabla-3-5"></a>
+
+**Tabla 3.5**
+
+*Navegación global según el rol*
+
+| Rol | Pantalla inicial | Módulos del menú |
+| :--- | :--- | :--- |
+| **Veterinario** | Agenda | Agenda, Recepción y Pacientes |
+| **Administrador** | Resumen del Día | Resumen del Día, Agenda, Pacientes, Inventario y Personal |
+| **Recepcionista** | Recepción | Recepción, Agenda, Pacientes, Recordatorios y Lista de Contactos |
+
+Cuando una persona tiene más de un rol, el menú reúne los módulos de todos ellos, lo que evita cambiar de cuenta en las clínicas más pequeñas.
+
+Dos decisiones orientan esta propuesta. La primera es que Historia Clínica y Vacunas no aparecen en el menú lateral, porque siempre se consultan sobre un paciente: se llega a ellas desde su ficha. La segunda es que no se utilizan migas de pan (*breadcrumbs*), ya que la aplicación tiene como máximo tres niveles (módulo, ficha y pestaña). El menú resaltado indica la ubicación y un enlace de regreso en cada ficha permite volver al módulo.
+
 ### 3.1.3. Landing Page UI Design
 
 #### 3.1.3.1. Landing Page Wireframe
