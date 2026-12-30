@@ -136,6 +136,100 @@ El proyecto no contará con clínicas piloto, por lo que estas metas se comproba
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
+A partir del Lean UX Process se formula un hypothesis statement por cada feature assumption enunciada en la sección [1.2.2.2](#1222-lean-ux-assumptions). Cada hipótesis sigue la plantilla de Gothelf (2024) y vincula un resultado de negocio, las personas que lo hacen posible, el beneficio que obtienen y la funcionalidad que lo habilita.
+
+Como el proyecto no contará con clínicas piloto, los resultados se comprobarán en pruebas del producto con datos ficticios. El sustento de cada hipótesis resume la evidencia que la respalda, pero no la da por demostrada: los estudios peruanos citados analizan casos locales y sus cifras no representan a todo el sector.
+
+**Hypothesis Statement 01 (a partir de F1)**
+
+- **Creemos que lograremos** que el recorrido de una cita, desde que se programa hasta que se atiende, se complete en ACTPet sin recurrir a un cuadernillo.
+- **Si** el personal de recepción
+- **Alcanza** programar, reprogramar y cancelar citas sin tachar anotaciones ni hacer esperar a quien está en el mostrador
+- **Con** la agenda digital de citas.
+
+*Sustento:* En la clínica Bamby Vet, de Sullana, las citas se anotaban en un cuadernillo que podía perderse y era difícil de corregir. Con una aplicación web, el tiempo promedio de registro de una cita se redujo en 83,14 % (Ramos More y Torres Juárez, 2024).
+
+**Hypothesis Statement 02 (a partir de F2)**
+
+- **Creemos que lograremos** que el sistema advierta todo intento de registrar por segunda vez a un mismo paciente durante las pruebas.
+- **Si** el personal de recepción y los veterinarios
+- **Alcanzan** reconocer a un paciente que regresa sin volver a pedir ni escribir sus datos y los de su dueño
+- **Con** el registro único que vincula a cada mascota con su dueño.
+
+*Sustento:* En Orejitas Vet, de Chimbote, la historia que no se encontraba obligaba a ingresar otra vez la información y generaba duplicados (Reyes Solís, 2024).
+
+**Hypothesis Statement 03 (a partir de F3)**
+
+- **Creemos que lograremos** que toda atención registrada en las pruebas quede completa y pueda consultarse en la visita siguiente, sin recurrir a una ficha en papel.
+- **Si** los médicos veterinarios
+- **Alcanzan** conocer los antecedentes y tratamientos del paciente antes de decidir, aunque lo haya atendido otro colega
+- **Con** la historia clínica digital, ordenada por fecha y con campos definidos.
+
+*Sustento:* En la clínica María Auxiliadora, de Lima, la tasa de pérdida de información de las historias clínicas pasó de 46,01 % a 11,33 % con un sistema web (Gordillo Silva y Talavera Pacheco, 2023).
+
+**Hypothesis Statement 04 (a partir de F4)**
+
+- **Creemos que lograremos** que la historia de un paciente que regresa se encuentre en menos de 30 segundos y que el 100 % de las historias registradas en las pruebas pueda localizarse.
+- **Si** los médicos veterinarios
+- **Alcanzan** dedicar a la atención el tiempo que hoy pierden buscando fichas
+- **Con** el buscador por nombre de la mascota o de su dueño.
+
+*Sustento:* Con un sistema web, la búsqueda de la historia pasó de ocupar el 36,17 % del tiempo de atención al 11,00 % en una clínica de Lima (Gordillo Silva y Talavera Pacheco, 2023), y la eficacia de la búsqueda subió de 60,85 % a 99,28 % en otra de Carabayllo (Herrera Vásquez, 2017). El límite de 30 segundos es una meta del equipo, no un valor tomado de estos estudios.
+
+**Hypothesis Statement 05 (a partir de F5)**
+
+- **Creemos que lograremos** que las dosis aplicadas y la próxima fecha de vacunación de cada paciente de las pruebas puedan consultarse en ACTPet sin depender de la cartilla.
+- **Si** los médicos veterinarios
+- **Alcanzan** saber qué vacunas tiene el paciente y cuáles le corresponden, aunque el dueño no lleve la cartilla
+- **Con** el control de vacunas con dosis aplicadas y próximas fechas.
+
+*Sustento:* En Orejitas Vet se perdía el control de las vacunas, que se anotaban en cartillas (Reyes Solís, 2024). Es un registro de uso frecuente: el 75,8 % de los hogares con perros de tres meses o más los vacuna cada año contra la rabia (INEI, 2026b).
+
+**Hypothesis Statement 06 (a partir de F6)**
+
+- **Creemos que lograremos** que, en las pruebas, ningún usuario acceda a información o acciones que no corresponden a su función.
+- **Si** los veterinarios, los administradores y el personal de recepción
+- **Alcanzan** encontrar solo lo que necesitan para su trabajo, con la información clínica y los datos de los dueños protegidos
+- **Con** el acceso diferenciado por tipo de usuario.
+
+*Sustento:* La Ley N.° 29733 obliga al titular de un banco de datos personales a adoptar medidas técnicas, organizativas y legales para garantizar su seguridad (Congreso de la República del Perú, 2011, art. 9). Su reglamento exige que los sistemas que tratan estos datos cuenten con control de acceso (Ministerio de Justicia y Derechos Humanos, 2024, art. 46). La norma respalda la necesidad de la función; que además facilite el trabajo diario es un supuesto del equipo.
+
+**Hypothesis Statement 07 (a partir de F7)**
+
+- **Creemos que lograremos** que toda cita o vacuna próxima de las pruebas genere su recordatorio para el personal en la fecha prevista.
+- **Si** los miembros del personal de recepción
+- **Alcanzan** saber a qué dueños deben contactar sin revisar las fichas una por una ni depender de la memoria
+- **Con** el sistema de recordatorios de citas y vacunas próximas.
+
+*Sustento:* En la atención médica de personas, una revisión de siete estudios con 5841 participantes encontró que los recordatorios por mensaje de texto aumentan la asistencia frente a no enviar ninguno (RR 1,14; IC del 95 %: 1,03 a 1,26) (Gurol-Urganci et al., 2013). En veterinaria, un estudio canadiense halló que el 40 % de los clientes acudió tras recibir un aviso y que los de vacunación obtenían cerca de tres veces menos respuesta que los demás (Adams et al., 2006). El recordatorio ayuda, pero no asegura la visita.
+
+**Hypothesis Statement 08 (a partir de F8)**
+
+- **Creemos que lograremos** que todo producto de las pruebas que llegue a su nivel mínimo o se acerque a su vencimiento genere un aviso antes de agotarse o caducar.
+- **Si** los administradores de la clínica
+- **Alcanzan** reponer a tiempo las vacunas, los medicamentos y los insumos, antes de que falten en una atención
+- **Con** el inventario con avisos de nivel mínimo y de vencimiento.
+
+*Sustento:* En una encuesta a 63 comerciantes de veterinarias de Juliaca, el control de inventarios resultó de nivel medio en el 50,8 % de los casos y bajo en el 27,0 %; solo el 22,2 % alcanzó un nivel alto (Rodriguez Fernandez, 2025). El estudio no midió el efecto de los avisos automáticos, que queda por validar.
+
+**Hypothesis Statement 09 (a partir de F9)**
+
+- **Creemos que lograremos** que el estado de cada paciente que llega a la clínica pueda seguirse en ACTPet durante toda su visita, desde la espera hasta el fin de la atención.
+- **Si** el personal de recepción y los veterinarios
+- **Alcanzan** saber quién espera, quién está en consulta y quién sigue, sin interrumpirse para preguntarlo
+- **Con** el panel de recepción con los estados en espera, en atención y atendido.
+
+*Sustento:* En Bamby Vet, la programación de citas por teléfono o en persona generaba extensas filas de espera (Ramos More y Torres Juárez, 2024). No se encontraron estudios que midan el efecto de un panel de este tipo en clínicas veterinarias, por lo que su beneficio es un supuesto del equipo.
+
+**Hypothesis Statement 10 (a partir de F10)**
+
+- **Creemos que lograremos** que todo horario liberado por una cancelación o reprogramación en las pruebas vuelva a quedar disponible en la agenda.
+- **Si** los miembros del personal de recepción
+- **Alcanzan** conocer con anticipación qué citas se mantienen y ofrecer a otro paciente los horarios que quedan libres
+- **Con** la lista diaria de contactos, donde se marca cada cita como confirmada, reprogramada o cancelada.
+
+*Sustento:* La revisión citada en la hipótesis 07 encontró también que los recordatorios por mensaje de texto y por llamada logran una asistencia similar (RR 0,99; IC del 95 %: 0,95 a 1,02) (Gurol-Urganci et al., 2013), por lo que recepción puede contactar al dueño por el canal que ya usa. No mide cuántos horarios liberados vuelven a ocuparse, dato que solo se conocerá con el uso real.
+
 #### 1.2.2.4. Lean UX Canvas
 
 ## 1.3. Segmentos objetivo
