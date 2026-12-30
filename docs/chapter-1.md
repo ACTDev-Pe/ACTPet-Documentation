@@ -82,7 +82,7 @@ A partir del análisis del dominio del problema se enuncian las creencias que so
 **Business Assumptions**
 
 1. Existe un número suficiente de clínicas veterinarias pequeñas en el Perú que todavía registran citas e historias clínicas a mano y que estarían dispuestas a cambiar de método.
-2. Los sustitutos reales de ACTPet son el cuadernillo, el folio y la cartilla de vacunas, y no otros programas de gestión veterinaria.
+2. Además de las plataformas comerciales presentes en el mercado peruano (como muvets, VetPraxis, OkVet o QVET), una parte de las clínicas veterinarias pequeñas continúa utilizando cuadernillos, folios físicos, cartillas de vacunas y hojas de cálculo como sustitutos cotidianos.
 3. El administrador y el veterinario deciden juntos si la clínica adopta la herramienta, de modo que ACTPet debe demostrar su valor tanto en la gestión como en la consulta.
 4. Ofrecer ACTPet como software de código abierto, gratuito y en español elimina las barreras de licencia e idioma que limitan la adopción de otras alternativas.
 5. Los servicios de hosting gratuitos bastan para publicar y operar ACTPet durante el proyecto, y sus límites de uso y almacenamiento no impiden el trabajo de una clínica pequeña.
