@@ -184,7 +184,52 @@ La [Tabla 3.2](#tabla-3-2) resume los criterios de consulta y filtrado por módu
 
 ### 3.1.3. Landing Page UI Design
 
+La Landing Page presenta ACTPet a los visitantes interesados en digitalizar la gestión de su clínica veterinaria. Su diseño responde a dos historias de usuario del epic EP08:
+
+* **US23. Conocer la propuesta:** El visitante encuentra el problema que resuelve ACTPet, sus funciones por rol y su modalidad de servicio SaaS por planes, desde un teléfono o una computadora.
+* **US24. Acceder a ACTPet:** El visitante revisa los planes y llega al registro o inicio de sesión.
+
+Los diseños se encuentran disponibles en Figma: [ACTPet - Landing Page Wireframes](https://www.figma.com/design/D7M72DYhxBj5JzBg81ubHc/).
+
 #### 3.1.3.1. Landing Page Wireframe
+
+Los wireframes definen la distribución y la jerarquía del contenido en baja fidelidad. Se utilizan tonos grises y recuadros en lugar de imágenes e íconos, por lo que los colores y la tipografía de la sección 3.1.1 se aplican en el mock-up. Los números ubicados al margen de las figuras corresponden a las secciones descritas en este apartado.
+
+La [Figura 3.6](#figura-3-6) presenta la versión de escritorio, con un ancho de 1440 px. La [Figura 3.7](#figura-3-7) presenta la versión móvil, con un ancho de 390 px.
+
+<a id="figura-3-6"></a>
+
+**Figura 3.6**
+
+*Wireframe de la Landing Page para escritorio*
+
+<img src="../assets/chapter-3/landing-wireframe-desktopc.png" alt="Wireframe de la Landing Page de ACTPet para escritorio" width="700">
+
+<a id="figura-3-7"></a>
+
+**Figura 3.7**
+
+*Wireframe de la Landing Page para móvil*
+
+<img src="../assets/chapter-3/landing-wireframe-mobile.png" alt="Wireframe de la Landing Page de ACTPet para móvil, con el menú abierto" width="700">
+
+##### Descripción y Sustento
+
+1. **Encabezado:** Contiene el logotipo, los enlaces Inicio, Funcionalidades y Planes, y el botón Iniciar Sesión. Emplea las etiquetas definidas en la sección 3.1.2.2, de modo que el personal que ya usa ACTPet accede sin recorrer la página.
+2. **Inicio:** Presenta la propuesta de valor, un texto breve y una captura de la agenda. El botón Comenzar dirige a la sección Acceso al sistema, y Ver Planes, a la sección Planes (US24). El texto presenta a ACTPet como un servicio en línea desde este primer bloque.
+3. **El problema:** Expone tres dificultades documentadas en la sección 1.2.1: historias clínicas perdidas o duplicadas, citas en cuadernillos y vacunas sin seguimiento. Permite que el visitante reconozca su situación antes de conocer la solución (US23).
+4. **Cómo funciona:** Resume el uso del sistema en tres pasos: registrar al paciente, programar la cita, y atender y actualizar la historia. Simplifica la organización secuencial de la sección 3.1.2.1.
+5. **Funcionalidades:** Describe en seis tarjetas los módulos Agenda, Pacientes, Historia Clínica, Vacunas, Recordatorios e Inventario. Las tarjetas comparten el mismo formato para facilitar su comparación.
+6. **Funciones por rol:** Muestra tres tareas principales del veterinario, del administrador y del recepcionista. Cumple el criterio de la US23 que solicita presentar las funciones por rol.
+7. **Planes:** Presenta la oferta comercial de ACTPet como servicio SaaS de pago. Cada tarjeta reserva espacio para el nombre del plan, su precio y lo que incluye, y su botón Comenzar dirige a la sección Acceso al sistema. El contenido entre corchetes está por definir.
+8. **Acceso al sistema:** Ofrece dos acciones: Registrar Clínica, para una clínica nueva, e Iniciar Sesión, para el personal con cuenta. Precisa que el acceso es exclusivo para el personal de la clínica.
+9. **Pie de página:** Identifica a ACTDev como desarrollador y repite los enlaces Inicio, Funcionalidades y Planes.
+
+**Adaptación a móvil**
+
+* **Contenido:** Se conservan las nueve secciones y sus textos en una sola columna, para que el visitante pueda leer todo el contenido desde un teléfono (US23).
+* **Menú:** Los enlaces y el botón Iniciar Sesión se agrupan en un botón de menú. La Figura 3.7 muestra también el menú abierto.
+* **Botones:** Ocupan el ancho disponible y miden 48 px de alto, valor incluido en la retícula de 8 px de la sección 3.1.1.1.
 
 #### 3.1.3.2. Landing Page Mock-up
 
