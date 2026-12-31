@@ -184,8 +184,6 @@ La [Tabla 3.2](#tabla-3-2) resume los criterios de consulta y filtrado por módu
 
 ### 3.1.3. Landing Page UI Design
 
-#### 3.1.3.1. Landing Page Wireframe
-
 La Landing Page presenta ACTPet a los visitantes interesados en digitalizar la gestión de su clínica veterinaria. Su diseño responde a dos historias de usuario del epic EP08:
 
 * **US23. Conocer la propuesta:** El visitante encuentra el problema que resuelve ACTPet, sus funciones por rol y su modalidad de servicio SaaS por planes, desde un teléfono o una computadora.
